@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="ニコニコチャンネルプラス、Sheeta、Qlover、Sapocia、Audee、Bayfmなどのファンクラブチャンネル一覧。検索・絞り込み・テーマ切替付き。">
+    <title>Channel Catalog</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script>
+      // FOUC防止: 保存済みテーマを描画前に反映する。既定は light。
+      try {
+        var t = localStorage.getItem("theme") || "light";
+        document.querySelector('meta[name="color-scheme"]').content = t;
+        document.documentElement.dataset.theme = t;
+      } catch (e) { /* localStorageが使えない場合は既定のまま */ }
+    </script>
+  </head>
+  <body>
+    <!--{{__BODY__}}-->
+  </body>
+</html>

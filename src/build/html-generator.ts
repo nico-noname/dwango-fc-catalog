@@ -162,12 +162,7 @@ ${domConfig}
   </div>
   <button id="${CONFIG.DOM.IDS.THEME_TOGGLE}" class="btn-theme" title="テーマ切り替え" aria-label="テーマ切り替え" aria-pressed="false">🌓</button>
 </div>
-<main><ul class="grid" id="${CONFIG.DOM.IDS.GRID_CONTAINER}" tabindex="-1">${cardsHtml}</ul></main>
-<footer class="about">
-  <h2>About</h2>
-  <p>ニコニコチャンネルプラス、Sheeta、Qlover、Sapocia、Audee、Bayfmなどのファンクラブチャンネル一覧です。</p>
-  <p>ソースコードは <a href="https://github.com/nico-noname/dwango-fc-catalog">GitHub</a> で公開しています。ライセンスは <a href="https://github.com/nico-noname/dwango-fc-catalog/blob/main/LICENSE">Unlicense</a>（パブリックドメイン）です。</p>
-</footer>`.trim();
+<main><ul class="grid" id="${CONFIG.DOM.IDS.GRID_CONTAINER}" tabindex="-1">${cardsHtml}</ul></main>`.trim();
 
   const template = await readFile(CONFIG.PATHS.ASSETS.TEMPLATE, "utf-8");
   return template.replace(CONFIG.TOKENS.BODY, body);

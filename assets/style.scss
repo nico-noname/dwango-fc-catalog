@@ -1,0 +1,407 @@
+// Platform tag colours are NOT hardcoded here: sass-compiler.ts
+// replaces the __PLATFORM_COLORS__ marker below with a
+// $platform-tag-colors map generated from src/data/platforms.ts.
+
+@use "sass:map";
+
+/* __PLATFORM_COLORS__ */
+
+$themes: (
+  light: (
+    bg: #ffffff,
+    card: #eff0f4,
+    text: #1e293b,
+    sub: #64748b,
+    border: #e2e8f0,
+    shadow: rgba(0, 0, 0, 0.3),
+    icon-bg: #f1f5f9,
+  ),
+  dark: (
+    bg: #0f172a,
+    card: #1e293b,
+    text: #f1f5f9,
+    sub: #94a3b8,
+    border: #334155,
+    shadow: rgba(0, 0, 0, 0.3),
+    icon-bg: #334155,
+  ),
+);
+
+$z-layers: (
+  "base": 1,
+  "sticky": 10,
+  "overlay": 100,
+);
+
+@mixin apply-theme($m) {
+  $map: map.get($themes, $m);
+  --bg: #{map.get($map, bg)};
+  --card-bg: #{map.get($map, card)};
+  --text: #{map.get($map, text)};
+  --text-sub: #{map.get($map, sub)};
+  --border: #{map.get($map, border)};
+  --shadow: #{map.get($map, shadow)};
+  --icon-bg: #{map.get($map, icon-bg)};
+}
+
+:root {
+  // The <meta name="color-scheme"> override is mirrored here; the base
+  // declaration stays "light dark" so the page follows the system
+  // preference when no override is set.
+  color-scheme: light dark;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  @include apply-theme(light);
+  @media (prefers-color-scheme: dark) {
+    @include apply-theme(dark);
+  }
+}
+
+[data-theme="dark"] {
+  @include apply-theme(dark);
+}
+[data-theme="light"] {
+  @include apply-theme(light);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 0 24px 24px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -100px;
+  z-index: map.get($z-layers, "overlay");
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: var(--card-bg);
+  color: var(--text);
+  font-weight: 700;
+
+  &:focus-visible {
+    top: 8px;
+  }
+}
+
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: map.get($z-layers, "sticky");
+  background-color: var(--bg);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.2rem;
+  padding: 1rem 0.5rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1.5rem;
+
+  // Narrow screens: without wrap, the search input + 8+ filter buttons
+  // + theme button overflow on one row. Wrap, and let the search take
+  // a full row of its own.
+  @media (max-width: 640px) {
+    gap: 0.5rem;
+    padding: 0.75rem 0.25rem;
+
+    search {
+      flex: 1 1 100%;
+    }
+
+    .filter-btn {
+      padding: 6px 10px;
+    }
+  }
+
+  search {
+    flex: 0 1 400px;
+  }
+
+  #searchInput {
+    width: 100%;
+    padding: 10px 16px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card-bg);
+    color: var(--text);
+    outline: none;
+    font-size: 16px;
+    &:focus {
+      border-color: #3b82f6;
+    }
+  }
+
+  .filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .filter-btn {
+    padding: 8px 16px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--card-bg);
+    color: var(--text-sub);
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s;
+    &:hover {
+      background: var(--border);
+    }
+    &.active {
+      background: #3b82f6;
+      color: white;
+      border-color: transparent;
+    }
+  }
+
+  #themeBtn {
+    @extend .filter-btn;
+    font-size: 1.2rem;
+    padding: 4px 12px;
+    margin-left: auto;
+  }
+}
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.2s ease-in-out;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 12px var(--shadow);
+  // Most cards are off-screen: skip their layout/paint until near the
+  // viewport, with a placeholder size to avoid scrollbar jumping.
+  content-visibility: auto;
+  contain-intrinsic-size: 300px;
+
+  &:hover {
+    transform: translateY(-6px);
+    border-color: var(--brand-color);
+    box-shadow: 0 20px 25px -5px var(--shadow);
+  }
+
+  .card-img-container {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  .card-body {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 0.8rem;
+  }
+
+  .card-header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+
+    .tag {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 4px;
+
+      &-platform {
+        color: #fff;
+        @each $slug, $color in $platform-tag-colors {
+          &.#{$slug} {
+            background: $color;
+          }
+        }
+      }
+      &-id,
+      &-cat {
+        background: var(--border);
+        color: var(--text-sub);
+      }
+    }
+  }
+
+  .card-title {
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.3;
+    transition: color 0.2s ease;
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px;
+
+    &:hover {
+      color: var(--brand-color);
+    }
+
+    .icon {
+      width: 2.2rem;
+      height: 2.2rem;
+      border-radius: 6px;
+      object-fit: contain;
+      flex-shrink: 0;
+      &.no-img {
+        background-color: var(--icon-bg);
+        display: inline-block;
+      }
+    }
+    span {
+      display: inline-block;
+      word-break: break-all;
+    }
+  }
+
+  .card-sns {
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding-top: 8px;
+
+    .sns-link {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      background: var(--border);
+      border-radius: 6px;
+      color: var(--text-sub);
+      transition: all 0.2s ease;
+      &:hover {
+        background: var(--brand-color);
+        color: #fff;
+      }
+    }
+  }
+}
+
+// Per-card favorite / hide controls, overlaid on the top-right
+// corner of the card image. Hidden until the card is hovered or
+// focused (so they never disturb the header tags), except on touch
+// screens, where there is no hover — there they are always visible.
+// pointer-events is off while hidden so the overlay never blocks
+// clicks on the image link underneath.
+.card-link-wrapper {
+  position: relative;
+}
+
+.card .card-actions {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 1;
+  display: flex;
+  gap: 6px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+
+  .fav-btn,
+  .hide-btn {
+    padding: 2px 8px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    cursor: pointer;
+    font-size: 12px;
+    line-height: 1.5;
+    transition: all 0.2s ease;
+    &:hover {
+      background: rgba(0, 0, 0, 0.8);
+    }
+  }
+
+  .fav-btn.active {
+    color: #fbbf24;
+    border-color: #fbbf24;
+  }
+}
+
+.card:hover .card-actions,
+.card:focus-within .card-actions {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (hover: none) {
+  .card .card-actions {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+// Shown only in show-hidden mode: muted so hidden cards stand out
+// from the rest and can be unhidden.
+.card.hidden-card {
+  opacity: 0.55;
+}
+
+:root.theme-toggling,
+:root.theme-toggling * {
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .card .card-title,
+  .card .card-sns .sns-link,
+  .toolbar .filter-btn,
+  .card .card-actions {
+    transition: none;
+  }
+  .card:hover {
+    transform: none;
+  }
+}

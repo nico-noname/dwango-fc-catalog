@@ -36,8 +36,8 @@ test("default hidden ids: sorted, unique, 46 entries", () => {
   assert.deepEqual(DEFAULT_HIDDEN_IDS, [...DEFAULT_HIDDEN_IDS].sort((a, b) => a - b));
 });
 
-test("custom domains: 55 unique https URLs, no placeholders, no trailing slash", async () => {
-  assert.equal(CUSTOM_DOMAINS.length, 55);
+test("custom domains: 56 unique https URLs, no placeholders, no trailing slash", async () => {
+  assert.equal(CUSTOM_DOMAINS.length, 56);
   assert.equal(new Set(CUSTOM_DOMAINS).size, CUSTOM_DOMAINS.length);
   for (const d of CUSTOM_DOMAINS) {
     assert.ok(!d.includes("_"), `placeholder left in list: ${d}`);

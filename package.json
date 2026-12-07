@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "sass": "^1.108.2"
+  },
+  "description": "Fanclub channel catalog — fetches channel lists from nicochannel / sheeta / qlover / sapocia / audee / bayfm and custom domains, and builds a static searchable site.",
+  "devDependencies": {
+    "@types/node": "^24.0.0"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "name": "dwango-fc-catalog",
+  "private": true,
+  "scripts": {
+    "build": "node src/main.ts",
+    "check": "node --check src/main.ts && node --check src/serve.ts && node --check src/client/search.js",
+    "start": "node src/serve.ts",
+    "test": "node --test test/*.test.ts"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

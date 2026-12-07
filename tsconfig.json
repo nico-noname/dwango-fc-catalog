@@ -1,0 +1,15 @@
+{
+  // Editor / IDE support only. Node 24 runs the .ts files directly via
+  // type stripping, so there is no compile step (see README.md).
+  "compilerOptions": {
+    "target": "ES2024",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": ["src", "test"]
+}

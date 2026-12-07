@@ -46,7 +46,7 @@ export function generateCardsHtml(targetChannels: Channel[]): string {
       const sns = (d.fanclub_footer_snses ?? [])
         .map(
           (x) =>
-            `<a href="${x.sns_page_url ?? "#"}" target="_blank" class="sns-link">${escapeHtml(x.fanclub_sns?.display_name ?? "")}</a>`,
+            `<a href="${x.sns_page_url ?? "#"}" target="_blank" rel="noreferrer" class="sns-link">${escapeHtml(x.fanclub_sns?.display_name ?? "")}</a>`,
         )
         .join("");
 
@@ -96,7 +96,7 @@ export function generateCardsHtml(targetChannels: Channel[]): string {
       return `
 <li${idAttr} class="${CONFIG.DOM.CLASSES.CARD}" ${CONFIG.DOM.ATTRS.ID}="${c.id}" ${CONFIG.DOM.ATTRS.PLATFORM}="${plat}" ${CONFIG.DOM.ATTRS.SEARCH_TEXT}="${kw}" style="--brand-color: ${color}">
   <div class="card-link-wrapper">
-    <a href="${c.url}" target="_blank" class="card-img-link">
+    <a href="${c.url}" target="_blank" rel="noreferrer" class="card-img-link">
       <div class="card-img-container">${mainHtml}</div>
     </a>
     ${cardActions}
@@ -106,7 +106,7 @@ export function generateCardsHtml(targetChannels: Channel[]): string {
         <span class="tag tag-id">#${c.id}</span>
         ${siteTags}
       </div>
-      <a href="${c.url}" target="_blank" class="card-title-link">
+      <a href="${c.url}" target="_blank" rel="noreferrer" class="card-title-link">
         <div class="card-title">${iconHtml}<span>${escapeHtml(c.name)}</span></div>
       </a>
       <div class="card-sns">${sns}</div>

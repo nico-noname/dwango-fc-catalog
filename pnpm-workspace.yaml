@@ -1,0 +1,6 @@
+# No dependency needs its install script to run: sass is only used
+# to compile SCSS once via the JS API (no --watch), so @parcel/watcher
+# (a native optional dep of chokidar) must not block `pnpm install`
+# with ERR_PNPM_IGNORED_BUILDS. Recorded via `pnpm approve-builds`.
+allowBuilds:
+  '@parcel/watcher': false

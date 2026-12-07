@@ -14130,6 +14130,296 @@
     "generate": true
   },
   {
+    "id": 131,
+    "name": "浜辺美波オフィシャルサイト",
+    "url": "https://minami-hamabe.net",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [],
+      "current_fanclub_design": {
+        "app_show_shop": null,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 104747,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104748,
+            "menu_item_header": "RADIO & MOVIE",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": "https://minami-hamabe.net/videos",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104749,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "photo-gallery",
+              "theme_name": "PHOTO GALLERY"
+            },
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104750,
+            "menu_item_header": "SHOP",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": "https://store.sheeta.com/collections/minami-hamabe/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104751,
+            "menu_item_header": "PROFILE",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 5,
+            "menu_item_link_url": "https://minami-hamabe.net/articles/profile/arAYYSnVKVBRoZfACoTrv4SU",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104752,
+            "menu_item_header": "EVENT",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 6,
+            "menu_item_link_url": "https://minami-hamabe.net/articles/news?sort=published_at_desc&articleCategoryId=266",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104753,
+            "menu_item_header": "MESSAGE BOX",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 7,
+            "menu_item_link_url": "https://minami-hamabe.net/articles/messagebox/araHYPBCDuYAgmuQoBwzx3se",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104754,
+            "menu_item_header": "オフィシャルサイト公式X",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 8,
+            "menu_item_link_url": "https://twitter.com/minami_voyage",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          },
+          {
+            "id": 104755,
+            "menu_item_header": "ファンレターについて",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 9,
+            "menu_item_link_url": "https://minami-hamabe.net/articles/profile/aredH46JbLMx65tiWwtAAw2N",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 6039,
+          "design_color_theme_details": [
+            {
+              "color_code": "#4a9ccf",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 24173
+            },
+            {
+              "color_code": "#ed969f",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 24174
+            },
+            {
+              "color_code": "#48b1f2",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 24175
+            },
+            {
+              "color_code": "#ff78d1",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 24176
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 2,
+          "font_name": "Noto Serif JP",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": null,
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.minami-hamabe.net/public_html/site_design/fanclub_designs/17461/logo_image_path?time=1765508246",
+        "fanclub_design_sub_page_title": null,
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 36768,
+            "sns_page_url": "https://twitter.com/MINAMI373HAMABE"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "instagram",
+              "icon_image_path": "",
+              "id": 3
+            },
+            "id": 36769,
+            "sns_page_url": "https://www.instagram.com/minami_hamabe.official/"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "浜辺美波オフィシャルサイト",
+      "thumbnail_image_url": "https://cdn.minami-hamabe.net/public_html/site_design/fanclub_sites/131/fanclub_design_images/257113/fanclub_designs.thumbnail_image_path?time=1794304962",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS00131",
+      "hash_tag": null,
+      "content_provider": {
+        "copyright": "提供：東宝芸能株式会社\n撮影＝赤英路／スタイリスト＝瀬川結美子／ヘア＆メーク＝George／衣裳協力＝ユウミアリア、ダイアグラム（グレースコンチネンタル代官山本店）",
+        "service_provider": "© DWANGO Co., Ltd.",
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "浜辺美波オフィシャルサイト"
+        }
+      },
+      "favicon_url": "https://cdn.minami-hamabe.net/public_html/site_design/fanclub_sites/131/favicon_path?time=1772424178",
+      "description": "浜辺美波のオフィシャルサイトです。動画・ラジオ・生配信・グッズ・イベントなどさまざまな会員限定コンテンツを更新しています。"
+    },
+    "generate": true
+  },
+  {
     "id": 133,
     "name": "笠間淳の黄昏古書堂",
     "url": "https://nicochannel.jp/tasokosyo",

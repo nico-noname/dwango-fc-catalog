@@ -1,0 +1,62 @@
+# Daily scheduled build + GitHub Pages deploy.
+# Runs at midnight JST (00:00 JST = 15:00 UTC), or manually.
+# The public repo publishes dist/ to GitHub Pages from this workflow;
+# this test repo never runs it (Pages is off here).
+name: Scheduled build
+
+on:
+  schedule:
+    - cron: "0 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write # push the channels.json cache back to main
+  pages: write
+  id-token: write
+
+# A run in progress is never cancelled by the next one; overlapping
+# scheduled runs queue instead of deploying over each other.
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.26.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+
+      - name: Commit channels.json cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f channels.json
+          git diff --cached --quiet || git commit -m "Update channels.json cache"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

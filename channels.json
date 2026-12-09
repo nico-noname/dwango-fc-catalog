@@ -169644,6 +169644,189 @@
     "generate": true
   },
   {
+    "id": 1411,
+    "name": "わーすたのスタスタ・ストレージ",
+    "url": "https://sheeta.jp/wa-suta_sutasuta_storage",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1411/fanclub_design_images/257525/fanclub_app_settings.cover_image_path?time=1796111080",
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 104927,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": "#わーすたのスタンダードスタジオ",
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104928,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": "#わーすたのスーパースターロード・オブ・スタート",
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104929,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104930,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 9250,
+          "design_color_theme_details": [
+            {
+              "color_code": "#6b4eff",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 37033
+            },
+            {
+              "color_code": "#a33ff2",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 37034
+            },
+            {
+              "color_code": "#6200ff",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 37035
+            },
+            {
+              "color_code": "#40ffc9",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 37036
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1411/fanclub_design_images/257520/fanclub_designs.site_icon_image_path?time=1796110306",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1411/fanclub_design_images/257468/fanclub_designs.logo_image_path?time=1796071614",
+        "fanclub_design_sub_page_title": null,
+        "fanclub_footer_snses": [],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "わーすたのスタスタ・ストレージ",
+      "thumbnail_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1411/fanclub_design_images/257524/fanclub_designs.thumbnail_image_path?time=1796111057",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01411",
+      "hash_tag": "#わーすたのスタスタ",
+      "content_provider": {
+        "copyright": "提供：株式会社ドワンゴ",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "sheeta"
+        }
+      },
+      "favicon_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1411/fanclub_design_images/257521/fanclub_designs.favicon_image_path?time=1796110314",
+      "description": "わーすたのスタスタ・ストレージ"
+    },
+    "generate": true
+  },
+  {
     "id": 1416,
     "name": "テスト20261201",
     "url": "https://nicochannel.jp/test20261201",
@@ -169843,6 +170026,229 @@
         }
       },
       "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1416/fanclub_design_images/257477/fanclub_designs.favicon_image_path?time=1796095859",
+      "description": null
+    },
+    "generate": true
+  },
+  {
+    "id": 1422,
+    "name": "テスト20261208",
+    "url": "https://nicochannel.jp/test20261208",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [],
+      "current_fanclub_design": {
+        "app_show_shop": null,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1422/fanclub_design_images/257653/fanclub_top_main_visuals.full_screen_logo_image_path?time=1796705521",
+        "fanclub_menus": [
+          {
+            "id": 104931,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104932,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104933,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104934,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 6,
+              "menu_item_name": "応募"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104935,
+            "menu_item_header": "フッターリンク",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 5,
+            "menu_item_link_url": "https://example.com/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 1,
+          "design_color_theme_details": [
+            {
+              "color_code": "#5D54C0",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 1
+            },
+            {
+              "color_code": "#B752F2",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 2
+            },
+            {
+              "color_code": "#008FAD",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 3
+            },
+            {
+              "color_code": "#51EEC8",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 4
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1422/fanclub_design_images/257646/fanclub_designs.site_icon_image_path?time=1796705462",
+        "full_screen_menu_color_code": "#54c0a7",
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 4,
+          "menu_name": "テーマ4"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1422/fanclub_design_images/257645/fanclub_designs.logo_image_path?time=1796705457",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "動画見出し",
+          "live_title": "生放送見出し",
+          "application_form_title": "応募見出し"
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 36847,
+            "sns_page_url": "https://example.com/"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "YouTube",
+              "icon_image_path": "",
+              "id": 2
+            },
+            "id": 36848,
+            "sns_page_url": "https://example.com/"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "テスト20261208",
+      "thumbnail_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1422/fanclub_design_images/257648/fanclub_designs.thumbnail_image_path?time=1796705475",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01422",
+      "hash_tag": null,
+      "content_provider": {
+        "copyright": "提供：株式会社テスト",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "ニコニコチャンネルプラス"
+        }
+      },
+      "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1422/fanclub_design_images/257647/fanclub_designs.favicon_image_path?time=1796705468",
       "description": null
     },
     "generate": true

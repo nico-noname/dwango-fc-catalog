@@ -30,8 +30,8 @@ test("platforms: every filter slug has a tag colour", () => {
   }
 });
 
-test("default hidden ids: sorted, unique, 46 entries", () => {
-  assert.equal(DEFAULT_HIDDEN_IDS.length, 46);
+test("default hidden ids: sorted, unique, 47 entries", () => {
+  assert.equal(DEFAULT_HIDDEN_IDS.length, 47);
   assert.equal(new Set(DEFAULT_HIDDEN_IDS).size, DEFAULT_HIDDEN_IDS.length);
   assert.deepEqual(DEFAULT_HIDDEN_IDS, [...DEFAULT_HIDDEN_IDS].sort((a, b) => a - b));
 });

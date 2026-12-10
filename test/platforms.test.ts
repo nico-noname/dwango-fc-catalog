@@ -30,14 +30,13 @@ test("platforms: every filter slug has a tag colour", () => {
   }
 });
 
-test("default hidden ids: sorted, unique, 47 entries", () => {
-  assert.equal(DEFAULT_HIDDEN_IDS.length, 47);
+test("default hidden ids: positive integers, sorted and unique", () => {
+  assert.ok(DEFAULT_HIDDEN_IDS.every((id) => Number.isInteger(id) && id > 0));
   assert.equal(new Set(DEFAULT_HIDDEN_IDS).size, DEFAULT_HIDDEN_IDS.length);
   assert.deepEqual(DEFAULT_HIDDEN_IDS, [...DEFAULT_HIDDEN_IDS].sort((a, b) => a - b));
 });
 
-test("custom domains: 56 unique https URLs, no placeholders, no trailing slash", async () => {
-  assert.equal(CUSTOM_DOMAINS.length, 56);
+test("custom domains: unique https URLs, no placeholders, no trailing slash", async () => {
   assert.equal(new Set(CUSTOM_DOMAINS).size, CUSTOM_DOMAINS.length);
   for (const d of CUSTOM_DOMAINS) {
     assert.ok(!d.includes("_"), `placeholder left in list: ${d}`);

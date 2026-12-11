@@ -169644,6 +169644,196 @@
     "generate": true
   },
   {
+    "id": 1408,
+    "name": "モトカの革命ゼミ",
+    "url": "https://nicochannel.jp/motokamotoka",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1840,
+          "hashtag_name": "言論／社会／ビジネス"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": null,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 104739,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104740,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104741,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 1,
+          "design_color_theme_details": [
+            {
+              "color_code": "#5D54C0",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 1
+            },
+            {
+              "color_code": "#B752F2",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 2
+            },
+            {
+              "color_code": "#008FAD",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 3
+            },
+            {
+              "color_code": "#51EEC8",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 4
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1408/fanclub_design_images/257508/fanclub_designs.site_icon_image_path?time=1796109462",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 2,
+          "menu_name": "テーマ2"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1408/fanclub_design_images/257506/fanclub_designs.logo_image_path?time=1796109372",
+        "fanclub_design_sub_page_title": null,
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "YouTube",
+              "icon_image_path": "",
+              "id": 2
+            },
+            "id": 36766,
+            "sns_page_url": "https://www.youtube.com/@motokagekiha"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 36767,
+            "sns_page_url": "https://x.com/motok_saikai"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "モトカの革命ゼミ",
+      "thumbnail_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1408/fanclub_design_images/257509/fanclub_designs.thumbnail_image_path?time=1796109518",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01408",
+      "hash_tag": "#モトカ",
+      "content_provider": {
+        "copyright": "提供：元カゲキ派のモトカ",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "ニコニコチャンネルプラス"
+        }
+      },
+      "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1408/fanclub_design_images/257507/fanclub_designs.favicon_image_path?time=1796109389",
+      "description": "『元カゲキ派のモトカ』によるニコニコチャンネルプラス『モトカの革命ゼミ』。\n巨大独占資本であるGoogle社の軛から放たれ、本音の「総括」が全て明かされる。\nさらなる徹底した深掘り解説や生配信、そもそもYouTubeでは取り上げられないテーマまで含めて闘争する。\nなお、このチャンネルにも政治的意図や、過激な主張は一切ありません。"
+    },
+    "generate": true
+  },
+  {
     "id": 1411,
     "name": "わーすたのスタスタ・ストレージ",
     "url": "https://sheeta.jp/wa-suta_sutasuta_storage",

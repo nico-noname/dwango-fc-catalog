@@ -169269,6 +169269,191 @@
     "generate": true
   },
   {
+    "id": 1403,
+    "name": "女子酒歓談　〜今夜も無事にベロベロです〜",
+    "url": "https://sheeta.jp/amitomite",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1403/fanclub_design_images/257375/fanclub_app_settings.cover_image_path?time=1795744280",
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 104957,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104958,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104959,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 5,
+          "design_color_theme_details": [
+            {
+              "color_code": "#EC55B0",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 17
+            },
+            {
+              "color_code": "#FFA775",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 18
+            },
+            {
+              "color_code": "#FF4DB8",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 19
+            },
+            {
+              "color_code": "#FFB168",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 20
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "Noto Serif JP",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "border",
+          "id": 2,
+          "object_elevation_style_name": "ボーダー"
+        },
+        "design_header_font": {
+          "id": 2,
+          "font_name": "Noto Serif JP",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1403/fanclub_design_images/257369/fanclub_designs.site_icon_image_path?time=1795743992",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 2,
+          "color_code": "#000000",
+          "background_color_name": "ブラック"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1403/fanclub_design_images/257368/fanclub_designs.logo_image_path?time=1795743985",
+        "fanclub_design_sub_page_title": null,
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "instagram",
+              "icon_image_path": "",
+              "id": 3
+            },
+            "id": 36865,
+            "sns_page_url": "https://www.instagram.com/amitomite/?utm_source=ig_web_button_share_sheet"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "instagram",
+              "icon_image_path": "",
+              "id": 3
+            },
+            "id": 36866,
+            "sns_page_url": "https://www.instagram.com/amitomite_art/?utm_source=ig_web_button_share_sheet"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "女子酒歓談　〜今夜も無事にベロベロです〜",
+      "thumbnail_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1403/fanclub_design_images/257371/fanclub_designs.thumbnail_image_path?time=1795744082",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01403",
+      "hash_tag": "#冨手麻妙　#女優　#お酒　#お笑い　#プロレス　#アート",
+      "content_provider": {
+        "copyright": "提供：株式会社エイジアプロモーション",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "sheeta"
+        }
+      },
+      "favicon_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1403/fanclub_design_images/257370/fanclub_designs.favicon_image_path?time=1795743998",
+      "description": "女優　official fanclub\nエイジアプロモーション所属"
+    },
+    "generate": true
+  },
+  {
     "id": 1404,
     "name": "戸根千明  OFFICIAL FAN CLUB",
     "url": "https://nicochannel.jp/tonechiaki",
@@ -170619,6 +170804,210 @@
         }
       },
       "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1422/fanclub_design_images/257647/fanclub_designs.favicon_image_path?time=1796705468",
+      "description": null
+    },
+    "generate": true
+  },
+  {
+    "id": 1429,
+    "name": "テスト20261215",
+    "url": "https://nicochannel.jp/test20261215",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [],
+      "current_fanclub_design": {
+        "app_show_shop": null,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1429/fanclub_design_images/257762/fanclub_top_main_visuals.full_screen_logo_image_path?time=1797304871",
+        "fanclub_menus": [
+          {
+            "id": 105012,
+            "menu_item_header": "動画ヘッダー",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105013,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105014,
+            "menu_item_header": "生放送ヘッダー",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105015,
+            "menu_item_header": "応募ヘッダー",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 6,
+              "menu_item_name": "応募"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105016,
+            "menu_item_header": "ダミーリンク",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 5,
+            "menu_item_link_url": "https://example.com/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 1,
+          "design_color_theme_details": [
+            {
+              "color_code": "#5D54C0",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 1
+            },
+            {
+              "color_code": "#B752F2",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 2
+            },
+            {
+              "color_code": "#008FAD",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 3
+            },
+            {
+              "color_code": "#51EEC8",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 4
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1429/fanclub_design_images/257757/fanclub_designs.site_icon_image_path?time=1797304762",
+        "full_screen_menu_color_code": "#ffffff",
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1429/fanclub_design_images/257756/fanclub_designs.logo_image_path?time=1797304739",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "動画一覧",
+          "live_title": "生放送一覧",
+          "application_form_title": "応募一覧"
+        },
+        "fanclub_footer_snses": [],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "テスト20261215",
+      "thumbnail_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1429/fanclub_design_images/257759/fanclub_designs.thumbnail_image_path?time=1797304785",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01429",
+      "hash_tag": null,
+      "content_provider": {
+        "copyright": "提供：株式会社テスト",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "ニコニコチャンネルプラス"
+        }
+      },
+      "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1429/fanclub_design_images/257758/fanclub_designs.favicon_image_path?time=1797304775",
       "description": null
     },
     "generate": true

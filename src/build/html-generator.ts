@@ -154,10 +154,10 @@ ${domConfig}
     <input type="search" id="${CONFIG.DOM.IDS.SEARCH_INPUT}" class="search-input" placeholder="検索..." enterkeyhint="search" autocomplete="off">
   </search>
   <p id="${CONFIG.DOM.IDS.RESULT_COUNT}" class="visually-hidden" aria-live="polite"></p>
-  <div class="${CONFIG.DOM.CLASSES.FILTER_GROUP}" role="group" aria-label="プラットフォームで絞り込む">
+  <div class="${CONFIG.DOM.CLASSES.FILTER_GROUP} filter-group--platforms" role="group" aria-label="プラットフォームで絞り込む">
     ${filterButtonsHtml()}
   </div>
-  <div class="${CONFIG.DOM.CLASSES.FILTER_GROUP}" role="group" aria-label="Favorites and hidden">
+  <div class="${CONFIG.DOM.CLASSES.FILTER_GROUP} filter-group--toggles" role="group" aria-label="Favorites and hidden">
     ${favAndHiddenButtons}
   </div>
   <button id="${CONFIG.DOM.IDS.THEME_TOGGLE}" class="btn-theme" title="テーマ切り替え" aria-label="テーマ切り替え" aria-pressed="false">🌓</button>

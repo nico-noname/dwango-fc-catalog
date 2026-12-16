@@ -141,8 +141,8 @@ export async function buildFullPage(cardsHtml: string): Promise<string> {
   // with the platform buttons instead of replacing them. Same for the
   // show-hidden toggle.
   const favAndHiddenButtons = `
-    <button id="${CONFIG.DOM.IDS.FAV_FILTER}" class="${CONFIG.DOM.CLASSES.FILTER_BTN}" aria-pressed="false">★ お気に入り</button>
-    <button id="${CONFIG.DOM.IDS.SHOW_HIDDEN_TOGGLE}" class="${CONFIG.DOM.CLASSES.FILTER_BTN}" aria-pressed="false">非表示を表示</button>`.trim();
+    <button id="${CONFIG.DOM.IDS.FAV_FILTER}" class="${CONFIG.DOM.CLASSES.FILTER_BTN}" aria-pressed="false">★ Favorites</button>
+    <button id="${CONFIG.DOM.IDS.SHOW_HIDDEN_TOGGLE}" class="${CONFIG.DOM.CLASSES.FILTER_BTN}" aria-pressed="false">Show hidden</button>`.trim();
 
   const body = `
 <a class="skip-link" href="#${CONFIG.DOM.IDS.GRID_CONTAINER}">一覧へスキップ</a>
@@ -157,7 +157,7 @@ ${domConfig}
   <div class="${CONFIG.DOM.CLASSES.FILTER_GROUP}" role="group" aria-label="プラットフォームで絞り込む">
     ${filterButtonsHtml()}
   </div>
-  <div class="${CONFIG.DOM.CLASSES.FILTER_GROUP}" role="group" aria-label="お気に入りと非表示">
+  <div class="${CONFIG.DOM.CLASSES.FILTER_GROUP}" role="group" aria-label="Favorites and hidden">
     ${favAndHiddenButtons}
   </div>
   <button id="${CONFIG.DOM.IDS.THEME_TOGGLE}" class="btn-theme" title="テーマ切り替え" aria-label="テーマ切り替え" aria-pressed="false">🌓</button>

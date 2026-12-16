@@ -238,8 +238,8 @@ async function loadHarness(
   const cards = cardDefs.map((d, i) => makeCard(d.text, d.platform, d.id ?? i + 1));
   const favButtons = cards.map((c) => makeCardButton(Number(c.dataset.id), "お気に入りに追加", "★"));
   const hideButtons = cards.map((c) => makeCardButton(Number(c.dataset.id), "非表示にする", "✕"));
-  const favFilterBtn = makeToolbarButton("★ お気に入り");
-  const showHiddenBtn = makeToolbarButton("非表示を表示");
+  const favFilterBtn = makeToolbarButton("★ Favorites");
+  const showHiddenBtn = makeToolbarButton("Show hidden");
   const filterButtons = [
     makeFilterButton("all", true),
     makeFilterButton("sheeta", false),

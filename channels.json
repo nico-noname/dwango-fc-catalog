@@ -120687,6 +120687,12 @@
     "generate": true
   },
   {
+    "id": 1025,
+    "name": "取得失敗",
+    "url": "https://tunku.jp",
+    "generate": false
+  },
+  {
     "id": 1026,
     "name": "涼本あきほの一本腹八分目！",
     "url": "https://audee-membership.jp/akiho-suzumoto",

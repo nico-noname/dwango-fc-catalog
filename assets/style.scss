@@ -164,10 +164,30 @@ a {
     }
   }
 
+  // Filter buttons: with 9 of them, plain flex-wrap leaves the last
+  // one (Custom) alone on its own row. flex-wrap: balance (css-flexbox-2,
+  // Chrome 150+) evens the rows out, but Firefox/Safari do not support
+  // it yet, so the fallback is an equal-width grid and balance-capable
+  // browsers switch back to flex via @supports. flex: 1 1 0 gives the
+  // group a definite width inside the toolbar; without it, the grid's
+  // auto-fill would collapse to a single column.
   .filter-group {
-    display: flex;
-    flex-wrap: wrap;
+    flex: 1 1 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
     gap: 8px;
+
+    // Narrower grid tracks on small screens so the buttons stay
+    // 3-ish per row instead of dropping to 2 columns (only matters
+    // for the grid fallback; flex-wrap: balance ignores this).
+    @media (max-width: 640px) {
+      grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+    }
+
+    @supports (flex-wrap: balance) {
+      display: flex;
+      flex-wrap: balance;
+    }
   }
 
   .filter-btn {

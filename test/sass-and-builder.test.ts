@@ -76,8 +76,8 @@ test("builder: writes a single index with all channels, plus style/script/favico
   assert.ok(index.includes('class="hide-btn"'));
   assert.ok(index.includes('id="favFilterBtn"'));
   assert.ok(index.includes('id="showHiddenBtn"'));
-  assert.ok(index.includes("★ お気に入り"));
-  assert.ok(index.includes("非表示を表示"));
+  assert.ok(index.includes("★ Favorites"));
+  assert.ok(index.includes("Show hidden"));
 
   const css = await readFile(CONFIG.PATHS.DIST.STYLE, "utf-8");
   assert.ok(css.includes(".card"));

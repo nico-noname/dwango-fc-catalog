@@ -4,6 +4,10 @@
 // background colour. They differ for Bayfm: its brand colour is navy
 // (#000080) but its tag has always been gold (#ffd700), like Custom.
 // Keep both fields.
+//
+// Editing this file (or data/custom-domains.json /
+// src/data/default-hidden-ids.ts) and pushing to main triggers an
+// automatic rebuild and deploy of the site.
 
 export interface Platform {
   domain: string;

@@ -164,7 +164,20 @@ a {
     }
   }
 
-  // Filter buttons: with 9 of them, plain flex-wrap leaves the last
+  // Two filter groups share the toolbar: the platform buttons (9)
+  // and the Favorites / Show hidden toggles (2). Only the platform
+  // group needs the row-balancing treatment below; the toggles are
+  // a plain flex row that must not stretch. When both groups shared
+  // the stretching grid style, they split the toolbar's free width
+  // between them and squeezed the platform buttons into three rows
+  // in the grid fallback (Firefox/Safari).
+  .filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  // Platform buttons: with 9 of them, plain flex-wrap leaves the last
   // one (Custom) alone on its own row. flex-wrap: balance (css-flexbox-2,
   // Chrome 150+) evens the rows out, but Firefox/Safari do not support
   // it yet, so the fallback is an equal-width grid and balance-capable
@@ -176,7 +189,7 @@ a {
   // buttons into two even rows even on wide screens where they fit
   // on one. Shrink-wrapped, they stay on one row until the toolbar
   // actually squeezes the group, then balance evens out the wrap.
-  .filter-group {
+  .filter-group--platforms {
     flex: 1 1 0;
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));

@@ -127,5 +127,9 @@ test("buildFullPage: toolbar, landmarks and filter buttons", async () => {
   assert.ok(html.includes("★ Favorites"));
   assert.ok(html.includes('id="showHiddenBtn"'));
   assert.ok(html.includes("Show hidden"));
+  // The two filter groups carry modifier classes so only the
+  // platform group gets the stretching grid/balance treatment.
+  assert.ok(html.includes('class="filter-group filter-group--platforms"'));
+  assert.ok(html.includes('class="filter-group filter-group--toggles"'));
   assert.ok(html.includes('"DEFAULT_HIDDEN_IDS":[8,56,61,62,163'));
 });

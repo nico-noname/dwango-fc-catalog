@@ -1,4 +1,4 @@
-// Custom-domain resolution: a site that is not on the six platforms
+// Custom-domain resolution: a site that is not on the seven platforms
 // exposes its fanclub_site_id and api_base_url at /site/settings.json.
 import type { ContentProvider } from "../types.ts";
 import type { FetchLike } from "./api.ts";

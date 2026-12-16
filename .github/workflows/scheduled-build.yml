@@ -1,5 +1,8 @@
 # Daily scheduled build + GitHub Pages deploy.
-# Runs at midnight JST (00:00 JST = 15:00 UTC), or manually.
+# Runs at midnight JST (00:00 JST = 15:00 UTC), manually, or when a
+# data file (platforms / custom domains / default hidden ids) is
+# pushed to main, so data edits reach the site without waiting for
+# the next scheduled run.
 # The public repo publishes dist/ to GitHub Pages from this workflow;
 # this test repo never runs it (Pages is off here).
 name: Scheduled build
@@ -8,6 +11,12 @@ on:
   schedule:
     - cron: "0 15 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "src/data/platforms.ts"
+      - "data/custom-domains.json"
+      - "src/data/default-hidden-ids.ts"
 
 permissions:
   contents: write # push the channels.json cache back to main

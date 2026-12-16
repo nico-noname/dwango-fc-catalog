@@ -170,7 +170,12 @@ a {
   // it yet, so the fallback is an equal-width grid and balance-capable
   // browsers switch back to flex via @supports. flex: 1 1 0 gives the
   // group a definite width inside the toolbar; without it, the grid's
-  // auto-fill would collapse to a single column.
+  // auto-fill would collapse to a single column. The balance branch
+  // instead shrink-wraps to content width (flex: 0 1 auto): if the
+  // group stretched to fill the toolbar, balance would split the
+  // buttons into two even rows even on wide screens where they fit
+  // on one. Shrink-wrapped, they stay on one row until the toolbar
+  // actually squeezes the group, then balance evens out the wrap.
   .filter-group {
     flex: 1 1 0;
     display: grid;
@@ -185,6 +190,8 @@ a {
     }
 
     @supports (flex-wrap: balance) {
+      flex: 0 1 auto;
+      min-width: 0;
       display: flex;
       flex-wrap: balance;
     }

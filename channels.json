@@ -120687,12 +120687,6 @@
     "generate": true
   },
   {
-    "id": 1025,
-    "name": "取得失敗",
-    "url": "https://tunku.jp",
-    "generate": false
-  },
-  {
     "id": 1026,
     "name": "涼本あきほの一本腹八分目！",
     "url": "https://audee-membership.jp/akiho-suzumoto",
@@ -137642,6 +137636,429 @@
     "generate": true
   },
   {
+    "id": 1145,
+    "name": "フェイクファクトリップス公式チャンネル for Lips",
+    "url": "https://tunku.jp/fakefactlips",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1154,
+          "hashtag_name": "映像"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 93988,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 93989,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 93990,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 93991,
+            "menu_item_header": "フェイクイファクトリップス公式サイト",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": "https://fakefactlips-drama.com/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 8089,
+          "design_color_theme_details": [
+            {
+              "color_code": "#14a4ad",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 32385
+            },
+            {
+              "color_code": "#f15ba6",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 32386
+            },
+            {
+              "color_code": "#65c8ce",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 32387
+            },
+            {
+              "color_code": "#4994eb",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 32388
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/20815/app_icon_path?time=1777382895",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1145/fanclub_design_images/254170/fanclub_designs.logo_image_path?time=1785720167",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "",
+          "live_title": "",
+          "application_form_title": ""
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 33119,
+            "sns_page_url": "https://x.com/_FakeFactLips_"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "instagram",
+              "icon_image_path": "",
+              "id": 3
+            },
+            "id": 33120,
+            "sns_page_url": "https://www.instagram.com/_fakefactlips_/"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "tiktok",
+              "icon_image_path": "",
+              "id": 5
+            },
+            "id": 33121,
+            "sns_page_url": "https://www.tiktok.com/@FakeFactLips"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "YouTube",
+              "icon_image_path": "",
+              "id": 2
+            },
+            "id": 33122,
+            "sns_page_url": "https://www.youtube.com/@fakefactlips-drama"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "フェイクファクトリップス公式チャンネル for Lips",
+      "thumbnail_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1145/fanclub_design_images/254171/fanclub_designs.thumbnail_image_path?time=1785720183",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01145",
+      "hash_tag": "#ドラマFFL",
+      "content_provider": {
+        "copyright": "提供：「フェイクファクトリップス」製作委員会",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "トゥンク"
+        }
+      },
+      "favicon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1145/favicon_path?time=1776852501",
+      "description": "ドラマ「フェイクファクトリップス」公式チャンネルです。\n\nⒸ末広マチ・竹書房／「フェイクファクトリップス」製作委員会"
+    },
+    "generate": true
+  },
+  {
+    "id": 1146,
+    "name": "bloome+",
+    "url": "https://tunku.jp/bloomeplus",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1155,
+          "hashtag_name": "見放題"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 99675,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 99676,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 99677,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 8893,
+          "design_color_theme_details": [
+            {
+              "color_code": "#14a4ad",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 35605
+            },
+            {
+              "color_code": "#f15ba6",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 35606
+            },
+            {
+              "color_code": "#65c8ce",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 35607
+            },
+            {
+              "color_code": "#4994eb",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 35608
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/22189/app_icon_path?time=1781599876",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/22189/logo_image_path?time=1781599876",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "",
+          "live_title": "",
+          "application_form_title": ""
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 35265,
+            "sns_page_url": "http://x.com/bloomeplus_OA"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "instagram",
+              "icon_image_path": "",
+              "id": 3
+            },
+            "id": 35266,
+            "sns_page_url": "https://www.instagram.com/bloomeplus_oa/"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "bloome+",
+      "thumbnail_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1146/thumbnail_image_path?time=1781662709",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01146",
+      "hash_tag": "#bloomeplus",
+      "content_provider": {
+        "copyright": "提供：株式会社アクロス",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "トゥンク"
+        }
+      },
+      "favicon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1146/favicon_path?time=1781662709",
+      "description": "“好き”を自由に楽しめる場所をテーマに、BLやLGBTQ＋、ブロマンス、多様なジャンルの作品を届けるコンテンツチャンネル「bloome+」。国内外の人気ドラマや話題作、独占配信タイトル、ジャンルの垣根を越えた作品をお届け中！"
+    },
+    "generate": true
+  },
+  {
     "id": 1150,
     "name": "甘味処きのみ",
     "url": "https://sapocia.com/kinomi_taruto",
@@ -140016,6 +140433,131 @@
     "generate": true
   },
   {
+    "id": 1172,
+    "name": "トゥンク　インフォメーション",
+    "url": "https://tunku.jp/info",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [],
+        "design_color_theme": {
+          "id": 8195,
+          "design_color_theme_details": [
+            {
+              "color_code": "#14a4ad",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 32809
+            },
+            {
+              "color_code": "#f15ba6",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 32810
+            },
+            {
+              "color_code": "#65c8ce",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 32811
+            },
+            {
+              "color_code": "#4994eb",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 32812
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/21007/app_icon_path?time=1778122017",
+        "full_screen_menu_color_code": "#14a4ad",
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": null,
+        "fanclub_design_sub_page_title": {
+          "vod_title": "",
+          "live_title": "",
+          "application_form_title": ""
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 33406,
+            "sns_page_url": "https://x.com/tunku_jp"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "トゥンク　インフォメーション",
+      "thumbnail_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1172/thumbnail_image_path?time=1777525557",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01172",
+      "hash_tag": "#トゥンク",
+      "content_provider": {
+        "copyright": "提供：株式会社ドワンゴ",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 4
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "トゥンク"
+        }
+      },
+      "favicon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1172/favicon_path?time=1777525557",
+      "description": "「トゥンク」内のおすすめコンテンツやキャンペーンをご紹介します！"
+    },
+    "generate": true
+  },
+  {
     "id": 1174,
     "name": "杉田水脈チャンネルプラス",
     "url": "https://nicochannel.jp/miosugita",
@@ -141403,6 +141945,405 @@
     "generate": true
   },
   {
+    "id": 1181,
+    "name": "BLアニメ / 生徒会長と不良の三上くん / マンガ",
+    "url": "https://tunku.jp/seimika",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1204,
+          "hashtag_name": "クリエイター"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/21908/full_screen_logo_image_path?time=1780813146",
+        "fanclub_menus": [
+          {
+            "id": 104474,
+            "menu_item_header": "作品紹介",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": "https://tunku.jp/seimika/s/character",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104475,
+            "menu_item_header": "高校生編1st",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": "https://tunku.jp/seimika/videos?tags%5B%5D=%E9%AB%98%E6%A0%A1%E7%94%9F%E7%B7%A81st&sort=display_date",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104476,
+            "menu_item_header": "高校生編2nd",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": "https://tunku.jp/seimika/videos?tags%5B%5D=%E9%AB%98%E6%A0%A1%E7%94%9F%E7%B7%A82nd&sort=display_date",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104477,
+            "menu_item_header": "高3受験編",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": "https://tunku.jp/seimika/videos?tags%5B%5D=%E9%AB%983%E5%8F%97%E9%A8%93%E7%B7%A8&sort=display_date",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104478,
+            "menu_item_header": "大学編",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 5,
+            "menu_item_link_url": "https://tunku.jp/seimika/videos?tags%5B%5D=%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%90%8C%E6%A3%B2%E7%B7%A8%EF%BC%883rd%EF%BC%89&sort=display_date",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104479,
+            "menu_item_header": "アニメ版",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 6,
+            "menu_item_link_url": "https://tunku.jp/seimika/videos?tags%5B%5D=%E3%82%A2%E3%83%8B%E3%83%A11st&sort=display_date",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104480,
+            "menu_item_header": "せいみかラジオ",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 7,
+            "menu_item_link_url": "https://tunku.jp/seimika/s/radio",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104481,
+            "menu_item_header": "声優コレクション",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 8,
+            "menu_item_link_url": "https://tunku.jp/seimika/videos?tags%5B%5D=%E5%A3%B0%E5%84%AA%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3&sort=display_date",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104482,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "kaihou",
+              "theme_name": "生徒会報"
+            },
+            "video_tag": null,
+            "display_order": 9,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104483,
+            "menu_item_header": "入会はこちら！",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 10,
+            "menu_item_link_url": "https://tunku.jp/seimika/welcome",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104484,
+            "menu_item_header": "公式BOOTH",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 11,
+            "menu_item_link_url": "https://my-shining-star.booth.pm/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          },
+          {
+            "id": 104485,
+            "menu_item_header": "ちはこ（作者）X",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 12,
+            "menu_item_link_url": "https://x.com/karaage_chihako",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          },
+          {
+            "id": 104486,
+            "menu_item_header": "三上X",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 13,
+            "menu_item_link_url": "https://x.com/mikamisachi",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          },
+          {
+            "id": 104487,
+            "menu_item_header": "会長X",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 14,
+            "menu_item_link_url": "https://x.com/shinakechi_ml",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 5,
+          "design_color_theme_details": [
+            {
+              "color_code": "#EC55B0",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 17
+            },
+            {
+              "color_code": "#FFA775",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 18
+            },
+            {
+              "color_code": "#FF4DB8",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 19
+            },
+            {
+              "color_code": "#FFB168",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 20
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 4,
+          "font_name": "Kiwi Maru",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/21908/app_icon_path?time=1780813146",
+        "full_screen_menu_color_code": "#EC55B0",
+        "design_background": {
+          "id": 2,
+          "color_code": "#000000",
+          "background_color_name": "ブラック"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/21908/logo_image_path?time=1780813146",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "",
+          "live_title": "",
+          "application_form_title": ""
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "YouTube",
+              "icon_image_path": "",
+              "id": 2
+            },
+            "id": 36685,
+            "sns_page_url": "https://www.youtube.com/@BLComic/videos"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 36686,
+            "sns_page_url": "https://x.com/KaichoMikami"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "instagram",
+              "icon_image_path": "",
+              "id": 3
+            },
+            "id": 36687,
+            "sns_page_url": "https://www.instagram.com/chihaco_k"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "tiktok",
+              "icon_image_path": "",
+              "id": 5
+            },
+            "id": 36688,
+            "sns_page_url": "https://www.tiktok.com/@seimikami"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "BLアニメ / 生徒会長と不良の三上くん / マンガ",
+      "thumbnail_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1181/thumbnail_image_path?time=1780471844",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01181",
+      "hash_tag": "#生徒会長と不良の三上くん #せいみか #不良 #ヤンキー受 #同級生 #高校生",
+      "content_provider": {
+        "copyright": "提供：ちはこ",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "トゥンク"
+        }
+      },
+      "favicon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1181/favicon_path?time=1780471844",
+      "description": "【累計3000万回視聴！】闇属性生徒会長×ぼっちヤンキー｜青春多めBL\n二人が付き合うまでの高校生編・付き合ってからの大学生編を中心としたコンテンツを掲載。\n\n【あらすじ】\nクラスから浮いてたヤンキー、三上に毎朝「可愛いね」と一方的に挨拶してくるクラスメイトがいた。\n彼は成績優秀、運動も出来る非の打ち所のない誰からも慕われる生徒会長。\n毎朝の一方的挨拶以外はまるで接点がない二人だったがひょんなことから三上が生徒会に入り 2人は急激に親しくなっていく。 \nだけど生徒会長は人知れず過去を背負い苦悩していた。\nその事がやがて学校全部を巻き込んだ事件に――…"
+    },
+    "generate": true
+  },
+  {
     "id": 1182,
     "name": "坂野愛羽のしゃけなべいべー！",
     "url": "https://nicochannel.jp/ai-shake",
@@ -142452,6 +143393,200 @@
     "generate": true
   },
   {
+    "id": 1187,
+    "name": "夜仁ろむるの癒し屋本舗",
+    "url": "https://tunku.jp/yoruniromuru",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1215,
+          "hashtag_name": "音声"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 95448,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 95449,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 95450,
+            "menu_item_header": "入会はこちら",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": "https://tunku.jp/yoruniromuru/welcome",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 8278,
+          "design_color_theme_details": [
+            {
+              "color_code": "#14a4ad",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 33141
+            },
+            {
+              "color_code": "#f15ba6",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 33142
+            },
+            {
+              "color_code": "#65c8ce",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 33143
+            },
+            {
+              "color_code": "#4994eb",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 33144
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/21182/app_icon_path?time=1778738767",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/21182/logo_image_path?time=1778738767",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "",
+          "live_title": "",
+          "application_form_title": ""
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 33700,
+            "sns_page_url": "https://x.com/yoruniromuru?s=21&t=RdJJ7_pGUhdQ9uPALtry_w"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "YouTube",
+              "icon_image_path": "",
+              "id": 2
+            },
+            "id": 33701,
+            "sns_page_url": "https://www.youtube.com/@%E5%A4%9C%E4%BB%81%E3%82%8D%E3%82%80%E3%82%8B"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "夜仁ろむるの癒し屋本舗",
+      "thumbnail_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1187/thumbnail_image_path?time=1778736503",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01187",
+      "hash_tag": "#夜仁ろむる",
+      "content_provider": {
+        "copyright": "提供：夜仁ろむる",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "トゥンク"
+        }
+      },
+      "favicon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1187/favicon_path?time=1778736503",
+      "description": "夜仁ろむるの癒し屋本舗"
+    },
+    "generate": true
+  },
+  {
     "id": 1188,
     "name": "夢乃らんのASMR研究室",
     "url": "https://nicochannel.jp/yumenolab",
@@ -143480,6 +144615,226 @@
     "generate": true
   },
   {
+    "id": 1194,
+    "name": "たきとあきオフィシャルファンクラブ",
+    "url": "https://tunku.jp/takitoaki",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1229,
+          "hashtag_name": "クリエイター"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/22281/full_screen_logo_image_path?time=1781845574",
+        "fanclub_menus": [
+          {
+            "id": 100153,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 100154,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 100155,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 100156,
+            "menu_item_header": "lit.link",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": "https://lit.link/takitoaki",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 8930,
+          "design_color_theme_details": [
+            {
+              "color_code": "#14a4ad",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 35753
+            },
+            {
+              "color_code": "#f15ba6",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 35754
+            },
+            {
+              "color_code": "#65c8ce",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 35755
+            },
+            {
+              "color_code": "#4994eb",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 35756
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/22281/app_icon_path?time=1781845574",
+        "full_screen_menu_color_code": "#14a4ad",
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/22281/logo_image_path?time=1781845574",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "",
+          "live_title": "",
+          "application_form_title": ""
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 35417,
+            "sns_page_url": "https://x.com/ta_itube"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "YouTube",
+              "icon_image_path": "",
+              "id": 2
+            },
+            "id": 35418,
+            "sns_page_url": "https://www.youtube.com/channel/UC8LQLOTW71Cp95uEr3fHWZg"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "instagram",
+              "icon_image_path": "",
+              "id": 3
+            },
+            "id": 35419,
+            "sns_page_url": "https://www.instagram.com/tak_itube?igsh=MWQwNGUydGY3MHQ0dA%3D%3D&utm_source=qr%2F"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "たきとあきオフィシャルファンクラブ",
+      "thumbnail_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1194/thumbnail_image_path?time=1781845279",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01194",
+      "hash_tag": "#たきとあき #BL #カップル",
+      "content_provider": {
+        "copyright": "提供：たきとあき",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "トゥンク"
+        }
+      },
+      "favicon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1194/favicon_path?time=1781845279",
+      "description": "たきとあきのオフィシャルファンクラブです！"
+    },
+    "generate": true
+  },
+  {
     "id": 1195,
     "name": "HOTEL まゆたま",
     "url": "https://nicochannel.jp/hotelmayutama",
@@ -143650,6 +145005,226 @@
     "generate": true
   },
   {
+    "id": 1196,
+    "name": "TOKYO MXドラマニア！BLチャンネル",
+    "url": "https://tunku.jp/mx_dramania",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1231,
+          "hashtag_name": "映像"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 99509,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 99510,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 99511,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 99512,
+            "menu_item_header": "『しもべの王子様』公式サイト",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": "https://s.mxtv.jp/drama/shimopuri/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 8870,
+          "design_color_theme_details": [
+            {
+              "color_code": "#14a4ad",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 35513
+            },
+            {
+              "color_code": "#f15ba6",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 35514
+            },
+            {
+              "color_code": "#65c8ce",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 35515
+            },
+            {
+              "color_code": "#4994eb",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 35516
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/22152/app_icon_path?time=1781434368",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/22152/logo_image_path?time=1781434368",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "",
+          "live_title": "",
+          "application_form_title": ""
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 35223,
+            "sns_page_url": "https://x.com/mx_dramania"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "instagram",
+              "icon_image_path": "",
+              "id": 3
+            },
+            "id": 35224,
+            "sns_page_url": "https://www.instagram.com/mx_dramania"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "tiktok",
+              "icon_image_path": "",
+              "id": 5
+            },
+            "id": 35225,
+            "sns_page_url": "https://www.tiktok.com/@mx_dramania"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "TOKYO MXドラマニア！BLチャンネル",
+      "thumbnail_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1196/thumbnail_image_path?time=1781433897",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01196",
+      "hash_tag": "#しもプリ",
+      "content_provider": {
+        "copyright": "提供：東京メトロポリタンテレビジョン株式会社",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "トゥンク"
+        }
+      },
+      "favicon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1196/favicon_path?time=1781433897",
+      "description": "TOKYO MXドラマニア！BLチャンネルです。\n小川史記（BUDDiiS）＆瀬戸利樹 W主演\n新金曜ドラマ『しもべの王子様』7月3日（金）よる11時スタート！"
+    },
+    "generate": true
+  },
+  {
     "id": 1197,
     "name": "あつまれ！まゆたま王国",
     "url": "https://sheeta.jp/mayutamakingdam",
@@ -143816,6 +145391,656 @@
       },
       "favicon_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1197/favicon_path?time=1779770384",
       "description": "ほにゃほにゃホラーVTuber・繭玉ザクロのファンクラブです♡\n日記や実写Vlog、壁紙の配布、Podcastの生収録に\nまゆたまとの通話チケットの特典も！\n是非加入してくださいﾈ。集え！まゆたま王国民！"
+    },
+    "generate": true
+  },
+  {
+    "id": 1200,
+    "name": "阿水一磨 BLボイスルーム",
+    "url": "https://tunku.jp/asuikazuma",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1236,
+          "hashtag_name": "音声"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 101547,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 101548,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 101549,
+            "menu_item_header": "入会はこちら",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": "https://tunku.jp/asuikazuma/welcome",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 101550,
+            "menu_item_header": "📺Youtube(BLボイスch)",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": "https://www.youtube.com/@AsuiKazuma?sub_confirmation=1",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          },
+          {
+            "id": 101551,
+            "menu_item_header": "📺Youtube 2nd(BLボイスコミックch)",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 5,
+            "menu_item_link_url": "https://www.youtube.com/channel/UC6WcIIMSt_YqRC6wcE41OAw?sub_confirmation=1",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          },
+          {
+            "id": 101552,
+            "menu_item_header": "📜活動一覧はこちら",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 6,
+            "menu_item_link_url": "https://suika-bl.com/links/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 8905,
+          "design_color_theme_details": [
+            {
+              "color_code": "#14a4ad",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 35653
+            },
+            {
+              "color_code": "#f15ba6",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 35654
+            },
+            {
+              "color_code": "#65c8ce",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 35655
+            },
+            {
+              "color_code": "#4994eb",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 35656
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/22210/app_icon_path?time=1781679806",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/22210/logo_image_path?time=1781679807",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "",
+          "live_title": "",
+          "application_form_title": ""
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 35890,
+            "sns_page_url": "https://x.com/AsuiKazuma"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "阿水一磨 BLボイスルーム",
+      "thumbnail_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1200/thumbnail_image_path?time=1781680226",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01200",
+      "hash_tag": "#阿水一磨 BLボイスルーム",
+      "content_provider": {
+        "copyright": "提供：阿水一磨",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "トゥンク"
+        }
+      },
+      "favicon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1200/favicon_path?time=1781680226",
+      "description": "阿水一磨 BLボイスルーム"
+    },
+    "generate": true
+  },
+  {
+    "id": 1201,
+    "name": "ぎゅっとBL。",
+    "url": "https://tunku.jp/gyu-bl",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1237,
+          "hashtag_name": "映像"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 96938,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 96939,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 96940,
+            "menu_item_header": "入会はこちら",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": "https://tunku.jp/gyu-bl/welcome",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 8,
+          "design_color_theme_details": [
+            {
+              "color_code": "#F4A6A9",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 29
+            },
+            {
+              "color_code": "#D4B5A3",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 30
+            },
+            {
+              "color_code": "#E2859B",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 31
+            },
+            {
+              "color_code": "#FFC9CB",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 32
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "Yusei Magic",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 10,
+          "font_name": "Yusei Magic",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/21559/app_icon_path?time=1780248784",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/21559/logo_image_path?time=1780248784",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "",
+          "live_title": "",
+          "application_form_title": ""
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 34292,
+            "sns_page_url": "https://x.com/gyu_toBL"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "YouTube",
+              "icon_image_path": "",
+              "id": 2
+            },
+            "id": 34293,
+            "sns_page_url": "https://www.youtube.com/@gyu-bl"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "ぎゅっとBL。",
+      "thumbnail_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1201/thumbnail_image_path?time=1779629135",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01201",
+      "hash_tag": "#ぎゅっとBL。",
+      "content_provider": {
+        "copyright": "提供：ぎゅっとBL。",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "トゥンク"
+        }
+      },
+      "favicon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1201/favicon_path?time=1779629135",
+      "description": "ぎゅっとBL。トゥンクのチャンネルです。"
+    },
+    "generate": true
+  },
+  {
+    "id": 1202,
+    "name": "【最高級BL】あまねのBLボイス屋さん",
+    "url": "https://tunku.jp/amanenobl",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1238,
+          "hashtag_name": "音声"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 96251,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 96252,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 96253,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 96254,
+            "menu_item_header": "入会はこちら！",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": "https://tunku.jp/amanenobl/welcome",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 1,
+          "design_color_theme_details": [
+            {
+              "color_code": "#5D54C0",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 1
+            },
+            {
+              "color_code": "#B752F2",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 2
+            },
+            {
+              "color_code": "#008FAD",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 3
+            },
+            {
+              "color_code": "#51EEC8",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 4
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 2,
+          "font_name": "Noto Serif JP",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/21371/app_icon_path?time=1779431162",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/21371/logo_image_path?time=1779431162",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "",
+          "live_title": "",
+          "application_form_title": ""
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "tiktok",
+              "icon_image_path": "",
+              "id": 5
+            },
+            "id": 34036,
+            "sns_page_url": "https://www.tiktok.com/@amanenone92"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "YouTube",
+              "icon_image_path": "",
+              "id": 2
+            },
+            "id": 34037,
+            "sns_page_url": "https://www.youtube.com/channel/UCqOI_84fGdmDpp0fTWxlRAw/featured"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 34038,
+            "sns_page_url": "https://x.com/Natsuki__0920"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "【最高級BL】あまねのBLボイス屋さん",
+      "thumbnail_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1202/thumbnail_image_path?time=1779429664",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01202",
+      "hash_tag": "#あまね　#あまねのBLボイス屋さん",
+      "content_provider": {
+        "copyright": "提供：あまね",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "トゥンク"
+        }
+      },
+      "favicon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1202/favicon_path?time=1779429664",
+      "description": "生放送で一人二役即興BL声劇を届けてます！！"
     },
     "generate": true
   },
@@ -146898,6 +149123,446 @@
     "generate": true
   },
   {
+    "id": 1225,
+    "name": "BreaL リアルBL体験談",
+    "url": "https://tunku.jp/breal_ch",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1474,
+          "hashtag_name": "映像"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 98910,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 98911,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 98912,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 98913,
+            "menu_item_header": "入会はこちら",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": "https://tunku.jp/breal_ch/welcome",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 8,
+          "design_color_theme_details": [
+            {
+              "color_code": "#F4A6A9",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 29
+            },
+            {
+              "color_code": "#D4B5A3",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 30
+            },
+            {
+              "color_code": "#E2859B",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 31
+            },
+            {
+              "color_code": "#FFC9CB",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 32
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/21971/app_icon_path?time=1781012034",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/21971/logo_image_path?time=1781012034",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "",
+          "live_title": "",
+          "application_form_title": ""
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "YouTube",
+              "icon_image_path": "",
+              "id": 2
+            },
+            "id": 34927,
+            "sns_page_url": "https://www.youtube.com/@BreaL_ch"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 34928,
+            "sns_page_url": "https://x.com/BreaLch"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "BreaL リアルBL体験談",
+      "thumbnail_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1225/thumbnail_image_path?time=1780492678",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01225",
+      "hash_tag": "#BreaL #ビリアル #BL #やおい #リアルBL #BL漫画 #BLアニメ",
+      "content_provider": {
+        "copyright": "提供：BreaL",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "トゥンク"
+        }
+      },
+      "favicon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1225/favicon_path?time=1780492678",
+      "description": "BreaL リアルBL体験談を漫画化!!\n本当にあったBL体験談を漫画アニメ化するチャンネル！🐣✨\n\n視聴者様から提供いただいた、\n素敵な【BL体験談】を漫画アニメ化して皆様へお届けしております🐣\n\n世界には素敵なBLが溢れています…！\n皆様の身近にも…素敵なBL体験があるかもしれません…！👀✨"
+    },
+    "generate": true
+  },
+  {
+    "id": 1226,
+    "name": "nooto.PICTURES",
+    "url": "https://tunku.jp/nooto",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1475,
+          "hashtag_name": "映像"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 99886,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 99887,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 99888,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 99889,
+            "menu_item_header": "入会はこちら",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": "https://tunku.jp/nooto/welcome",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 8912,
+          "design_color_theme_details": [
+            {
+              "color_code": "#5f5381",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 35681
+            },
+            {
+              "color_code": "#d0c6ef",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 35682
+            },
+            {
+              "color_code": "#c2b7e4",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 35683
+            },
+            {
+              "color_code": "#83e0df",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 35684
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "Dela Gothic One",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 5,
+          "font_name": "Dela Gothic One",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/22225/app_icon_path?time=1781683154",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_designs/22225/logo_image_path?time=1781683154",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "",
+          "live_title": "",
+          "application_form_title": ""
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "YouTube",
+              "icon_image_path": "",
+              "id": 2
+            },
+            "id": 35345,
+            "sns_page_url": "https://www.youtube.com/@nooto-bl"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "instagram",
+              "icon_image_path": "",
+              "id": 3
+            },
+            "id": 35346,
+            "sns_page_url": "https://www.instagram.com/nooto_bl/"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 35347,
+            "sns_page_url": "https://x.com/nooto_bl"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "tiktok",
+              "icon_image_path": "",
+              "id": 5
+            },
+            "id": 35348,
+            "sns_page_url": "https://www.tiktok.com/@nooto_bl"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "nooto.PICTURES",
+      "thumbnail_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1226/thumbnail_image_path?time=1780974443",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01226",
+      "hash_tag": "#nooto.",
+      "content_provider": {
+        "copyright": "提供：株式会社vivito",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "トゥンク"
+        }
+      },
+      "favicon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1226/favicon_path?time=1780974443",
+      "description": "nooto(ノオト)ピクチャーズは、作品を通して、「好きなものを好きと言えること」「多様な感情や関係性を肯定すること」を世界に発信。BLをジャンルで終わらせず、日本発のカルチャーとして未来へつないでいく事を目指しています。\n高い機動力、自由な発想、尖った企画で良質な作品を提供する事で更に多様性に富んだ実写BL市場の構築に貢献します。"
+    },
+    "generate": true
+  },
+  {
     "id": 1227,
     "name": "まゅのみるくスタンド",
     "url": "https://sapocia.com/m_mayu",
@@ -148234,6 +150899,196 @@
       },
       "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1236/fanclub_design_images/253266/fanclub_designs.favicon_image_path?time=1783252125",
       "description": "声優・女優・アーティストとして活動する結那の番組です。"
+    },
+    "generate": true
+  },
+  {
+    "id": 1237,
+    "name": "トゥンク ボイスシアター",
+    "url": "https://tunku.jp/voicetheater",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1492,
+          "hashtag_name": "声優"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": null,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 101269,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 101270,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 101271,
+            "menu_item_header": "応募フォーム",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 6,
+              "menu_item_name": "応募"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 9036,
+          "design_color_theme_details": [
+            {
+              "color_code": "#14a4ad",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 36177
+            },
+            {
+              "color_code": "#f15ba6",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 36178
+            },
+            {
+              "color_code": "#65c8ce",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 36179
+            },
+            {
+              "color_code": "#4994eb",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 36180
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "M PLUS Rounded 1c",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 2,
+          "font_name": "Noto Serif JP",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1237/fanclub_design_images/254498/fanclub_designs.site_icon_image_path?time=1786719969",
+        "full_screen_menu_color_code": "#14a4ad",
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1237/fanclub_design_images/254503/fanclub_designs.logo_image_path?time=1786721762",
+        "fanclub_design_sub_page_title": null,
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 35826,
+            "sns_page_url": "https://x.com/VoiceTheaterJP"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "YouTube",
+              "icon_image_path": "",
+              "id": 2
+            },
+            "id": 35827,
+            "sns_page_url": "https://www.youtube.com/@VoiceTheater"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "トゥンク ボイスシアター",
+      "thumbnail_image_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1237/fanclub_design_images/254500/fanclub_designs.thumbnail_image_path?time=1786720856",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01237",
+      "hash_tag": "#トゥンクボイスシアター",
+      "content_provider": {
+        "copyright": "提供：ダンガン株式会社",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "トゥンク"
+        }
+      },
+      "favicon_url": "https://cdn.tunku.jp/public_html/site_design/fanclub_sites/1237/fanclub_design_images/254499/fanclub_designs.favicon_image_path?time=1786719980",
+      "description": "様々なボイスコミックがお楽しみいただけるチャンネルです"
     },
     "generate": true
   },

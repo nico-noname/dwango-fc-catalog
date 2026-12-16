@@ -124,8 +124,8 @@ test("buildFullPage: toolbar, landmarks and filter buttons", async () => {
   assert.ok(html.includes('id="themeBtn"'));
   assert.ok(html.indexOf('id="themeBtn"') > html.indexOf('id="showHiddenBtn"'));
   assert.ok(html.includes('id="favFilterBtn"'));
-  assert.ok(html.includes("★ お気に入り"));
+  assert.ok(html.includes("★ Favorites"));
   assert.ok(html.includes('id="showHiddenBtn"'));
-  assert.ok(html.includes("非表示を表示"));
+  assert.ok(html.includes("Show hidden"));
   assert.ok(html.includes('"DEFAULT_HIDDEN_IDS":[8,56,61,62,163'));
 });

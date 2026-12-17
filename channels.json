@@ -172486,6 +172486,192 @@
     "generate": true
   },
   {
+    "id": 1405,
+    "name": "らゆたんランド （らゆま公式ファンクラブ）",
+    "url": "https://sheeta.jp/rayutan",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1405/fanclub_design_images/257801/fanclub_app_settings.cover_image_path?time=1797330616",
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 105024,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "game",
+              "theme_name": "ゲーム"
+            },
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105025,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105026,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105027,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 5,
+          "design_color_theme_details": [
+            {
+              "color_code": "#EC55B0",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 17
+            },
+            {
+              "color_code": "#FFA775",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 18
+            },
+            {
+              "color_code": "#FF4DB8",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 19
+            },
+            {
+              "color_code": "#FFB168",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 20
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1405/fanclub_design_images/257781/fanclub_designs.site_icon_image_path?time=1797321686",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1405/fanclub_design_images/257780/fanclub_designs.logo_image_path?time=1797321670",
+        "fanclub_design_sub_page_title": null,
+        "fanclub_footer_snses": [],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "らゆたんランド （らゆま公式ファンクラブ）",
+      "thumbnail_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1405/fanclub_design_images/257783/fanclub_designs.thumbnail_image_path?time=1797321710",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01405",
+      "hash_tag": "#らゆたんランド",
+      "content_provider": {
+        "copyright": "提供：株式会社RAYUMA GROUP",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "sheeta"
+        }
+      },
+      "favicon_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1405/fanclub_design_images/257782/fanclub_designs.favicon_image_path?time=1797321698",
+      "description": "らゆま公式ファンクラブサイトです"
+    },
+    "generate": true
+  },
+  {
     "id": 1407,
     "name": "テスト20261124",
     "url": "https://nicochannel.jp/test20261124",

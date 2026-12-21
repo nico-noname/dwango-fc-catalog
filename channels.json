@@ -173249,6 +173249,206 @@
     "generate": true
   },
   {
+    "id": 1412,
+    "name": "クレアの本音酒場",
+    "url": "https://sheeta.jp/hasumikurea-namahaishin",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1412/fanclub_design_images/257455/fanclub_app_settings.cover_image_path?time=1796012652",
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 104918,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104919,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104920,
+            "menu_item_header": "lit.link",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": "https://lit.link/kurea1203",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 5,
+          "design_color_theme_details": [
+            {
+              "color_code": "#EC55B0",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 17
+            },
+            {
+              "color_code": "#FFA775",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 18
+            },
+            {
+              "color_code": "#FF4DB8",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 19
+            },
+            {
+              "color_code": "#FFB168",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 20
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "M PLUS Rounded 1c",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 5,
+          "font_name": "Dela Gothic One",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1412/fanclub_design_images/257446/fanclub_designs.site_icon_image_path?time=1796012206",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 2,
+          "color_code": "#000000",
+          "background_color_name": "ブラック"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1412/fanclub_design_images/257445/fanclub_designs.logo_image_path?time=1796012199",
+        "fanclub_design_sub_page_title": null,
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "YouTube",
+              "icon_image_path": "",
+              "id": 2
+            },
+            "id": 36840,
+            "sns_page_url": "https://www.youtube.com/@claire-hasumi"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 36841,
+            "sns_page_url": "https://x.com/kurea_hasumi"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "instagram",
+              "icon_image_path": "",
+              "id": 3
+            },
+            "id": 36842,
+            "sns_page_url": "https://www.instagram.com/hasumi_kurea/"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "tiktok",
+              "icon_image_path": "",
+              "id": 5
+            },
+            "id": 36843,
+            "sns_page_url": "https://www.tiktok.com/@hasumi_kurea?_r=1&_t=ZS-9C1UiPIBGH2"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "クレアの本音酒場",
+      "thumbnail_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1412/fanclub_design_images/257448/fanclub_designs.thumbnail_image_path?time=1796012222",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01412",
+      "hash_tag": "#蓮実クレア #Bar",
+      "content_provider": {
+        "copyright": "提供：有限会社TITサービス",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "sheeta"
+        }
+      },
+      "favicon_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1412/fanclub_design_images/257644/fanclub_designs.favicon_image_path?time=1796628582",
+      "description": "いらっしゃいませ！ようこそクレアの本音酒場へ！\n私が経営するBARからのライブ配信はこのファンサイトから行います"
+    },
+    "generate": true
+  },
+  {
     "id": 1414,
     "name": "鳴坂みあはうす",
     "url": "https://nicochannel.jp/narusakamia",
@@ -173633,6 +173833,195 @@
     "generate": true
   },
   {
+    "id": 1420,
+    "name": "RADIO HAMAMATSUCHO",
+    "url": "https://qlover.jp/rh",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1876,
+          "hashtag_name": "声優"
+        },
+        {
+          "id": 1877,
+          "hashtag_name": "エンタメ"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_sites/1420/fanclub_design_images/257680/fanclub_app_settings.cover_image_path?time=1796881215",
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 104986,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104987,
+            "menu_item_header": "すべての動画",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 104988,
+            "menu_item_header": "番組について",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": "https://qlover.jp/rh/articles/news/arEk8RB534bw2R8cSCwiVeYf",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 9263,
+          "design_color_theme_details": [
+            {
+              "color_code": "#61a143",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 37085
+            },
+            {
+              "color_code": "#e56c9e",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 37086
+            },
+            {
+              "color_code": "#76ca4e",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 37087
+            },
+            {
+              "color_code": "#25afdb",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 37088
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_sites/1420/fanclub_design_images/257926/fanclub_designs.site_icon_image_path?time=1797572428",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 2,
+          "color_code": "#000000",
+          "background_color_name": "ブラック"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_sites/1420/fanclub_design_images/257925/fanclub_designs.logo_image_path?time=1797571259",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "動画",
+          "live_title": "生放送",
+          "application_form_title": "応募"
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 36872,
+            "sns_page_url": "https://x.com/radiohamamatsu"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "RADIO HAMAMATSUCHO",
+      "thumbnail_image_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_sites/1420/fanclub_design_images/257927/fanclub_designs.thumbnail_image_path?time=1797574015",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01420",
+      "hash_tag": "#ラジハマ　#入江玲於奈 #廣瀬千夏 #佐藤友咲 #神楽あかり",
+      "content_provider": {
+        "copyright": "(C) Nippon Cultural Broadcasting Inc.All rights reserved.",
+        "service_provider": "© DWANGO Co., Ltd.",
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "QloveR"
+        }
+      },
+      "favicon_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_sites/1420/fanclub_design_images/257928/fanclub_designs.favicon_image_path?time=1797575730",
+      "description": "地球そっくりの惑星アニマー星のラジオ局『ラジオ浜松町』から放送しているトーク番組。\nアニメ・ゲームの世界で活躍する方を中心に、\n様々なゲストをお迎えして、楽しいお話を伺います。\nパーソナリティは入江玲於奈、アシスタントは廣瀬千夏・佐藤友咲・神楽あかりが\n交代制で担当します。\n\n■文化放送（FM91.6／AM1134） 毎週金曜日20:30〜20:45"
+    },
+    "generate": true
+  },
+  {
     "id": 1422,
     "name": "テスト20261208",
     "url": "https://nicochannel.jp/test20261208",
@@ -173852,6 +174241,251 @@
       },
       "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1422/fanclub_design_images/257647/fanclub_designs.favicon_image_path?time=1796705468",
       "description": null
+    },
+    "generate": true
+  },
+  {
+    "id": 1423,
+    "name": "Lienelが今日もうるさくてすみません",
+    "url": "https://qlover.jp/lienel",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1873,
+          "hashtag_name": "アーティスト"
+        },
+        {
+          "id": 1874,
+          "hashtag_name": "アイドル"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_sites/1423/fanclub_design_images/257811/fanclub_app_settings.cover_image_path?time=1797350786",
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 105038,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105039,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105040,
+            "menu_item_header": "生放送",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105041,
+            "menu_item_header": "会員特典",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": "https://qlover.jp/lienel/articles/news/arBvemW3vdmqKASQAHTpmho2",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105042,
+            "menu_item_header": "番組について",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 5,
+            "menu_item_link_url": "https://qlover.jp/lienel/articles/news/arbpaVvttbPfgzdwufegsbza",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105043,
+            "menu_item_header": "Lienel オフィシャルサイト",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 6,
+            "menu_item_link_url": "https://lienel.jp/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 9265,
+          "design_color_theme_details": [
+            {
+              "color_code": "#61a143",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 37093
+            },
+            {
+              "color_code": "#e56c9e",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 37094
+            },
+            {
+              "color_code": "#76ca4e",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 37095
+            },
+            {
+              "color_code": "#25afdb",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 37096
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_sites/1423/fanclub_design_images/257807/fanclub_designs.site_icon_image_path?time=1797350727",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 2,
+          "color_code": "#000000",
+          "background_color_name": "ブラック"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_sites/1423/fanclub_design_images/257806/fanclub_designs.logo_image_path?time=1797350721",
+        "fanclub_design_sub_page_title": null,
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 36880,
+            "sns_page_url": "https://x.com/Lienel_joqr"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "tiktok",
+              "icon_image_path": "",
+              "id": 5
+            },
+            "id": 36881,
+            "sns_page_url": "https://www.tiktok.com/@lienel_urusumi"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "Lienelが今日もうるさくてすみません",
+      "thumbnail_image_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_sites/1423/fanclub_design_images/257808/fanclub_designs.thumbnail_image_path?time=1797350737",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01423",
+      "hash_tag": null,
+      "content_provider": {
+        "copyright": "(C) Nippon Cultural Broadcasting Inc.All rights reserved.",
+        "service_provider": "© DWANGO Co., Ltd.",
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "QloveR"
+        }
+      },
+      "favicon_url": null,
+      "description": "Lienelのメンバーが週替わりで2名ずつ出演\n「もうEBiDANの最若手じゃない！」と、隙あらばお互いをイジり、おしゃべりが止まらない6人がラジオを通して成長していく魅力全部乗せの30分をお届けします\n\n■文化放送（FM91.6／AM1134）毎週火曜日 深夜1時30分～2時00分（25時30分～26時00分）"
     },
     "generate": true
   },

@@ -174490,6 +174490,280 @@
     "generate": true
   },
   {
+    "id": 1426,
+    "name": "Takeru Naya official fanclub",
+    "url": "https://sheeta.jp/takerunaya-official",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1426/fanclub_design_images/257859/fanclub_app_settings.cover_image_path?time=1797473616",
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 105175,
+            "menu_item_header": "ABOUT FANCLUB",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": "https://sheeta.jp/takerunaya-official/s/about",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105176,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105177,
+            "menu_item_header": "PROFILE",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": "https://sheeta.jp/takerunaya-official/s/profile",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105178,
+            "menu_item_header": "LIVE STREAM",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105179,
+            "menu_item_header": "MOVIE",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 5,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105180,
+            "menu_item_header": "HOW TO JOIN",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 6,
+            "menu_item_link_url": "https://sheeta.jp/takerunaya-official/s/how-to-join",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105181,
+            "menu_item_header": "CONTACT",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 7,
+            "menu_item_link_url": "https://sheeta.jp/takerunaya-official/s/contact",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105182,
+            "menu_item_header": "OFFICIAL WEB SHOP",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 8,
+            "menu_item_link_url": "https://katawara78.official.ec/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 9285,
+          "design_color_theme_details": [
+            {
+              "color_code": "#587260",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 37173
+            },
+            {
+              "color_code": "#c9a883",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 37174
+            },
+            {
+              "color_code": "#40543d",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 37175
+            },
+            {
+              "color_code": "#919d61",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 37176
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "Noto Serif JP",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 2,
+          "font_name": "Noto Serif JP",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1426/fanclub_design_images/257849/fanclub_designs.site_icon_image_path?time=1797472778",
+        "full_screen_menu_color_code": "#4a6534",
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1426/fanclub_design_images/257848/fanclub_designs.logo_image_path?time=1797472744",
+        "fanclub_design_sub_page_title": {
+          "vod_title": "MOVIE",
+          "live_title": "LIVE",
+          "application_form_title": null
+        },
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 36908,
+            "sns_page_url": "https://x.com/patch_takeru78"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "instagram",
+              "icon_image_path": "",
+              "id": 3
+            },
+            "id": 36909,
+            "sns_page_url": "https://www.instagram.com/patch_takeru78/"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "Takeru Naya official fanclub",
+      "thumbnail_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1426/fanclub_design_images/257851/fanclub_designs.thumbnail_image_path?time=1797472819",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01426",
+      "hash_tag": "#納谷健 #ファンクラブ #俳優",
+      "content_provider": {
+        "copyright": "提供：納谷健",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "sheeta"
+        }
+      },
+      "favicon_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1426/fanclub_design_images/257850/fanclub_designs.favicon_image_path?time=1797472784",
+      "description": null
+    },
+    "generate": true
+  },
+  {
     "id": 1429,
     "name": "テスト20261215",
     "url": "https://nicochannel.jp/test20261215",
@@ -174689,6 +174963,206 @@
         }
       },
       "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1429/fanclub_design_images/257758/fanclub_designs.favicon_image_path?time=1797304775",
+      "description": null
+    },
+    "generate": true
+  },
+  {
+    "id": 1435,
+    "name": "テスト20261222",
+    "url": "https://nicochannel.jp/test20261222",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [],
+      "current_fanclub_design": {
+        "app_show_shop": null,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1435/fanclub_design_images/257989/fanclub_top_main_visuals.full_screen_logo_image_path?time=1797917020",
+        "fanclub_menus": [
+          {
+            "id": 105170,
+            "menu_item_header": "動画ヘッダー",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105171,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105172,
+            "menu_item_header": "生放送ヘッダー",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105173,
+            "menu_item_header": "応募ヘッダー",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 6,
+              "menu_item_name": "応募"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105174,
+            "menu_item_header": "ダミーリンク",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 5,
+            "menu_item_link_url": "https://example.com/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 1,
+          "design_color_theme_details": [
+            {
+              "color_code": "#5D54C0",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 1
+            },
+            {
+              "color_code": "#B752F2",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 2
+            },
+            {
+              "color_code": "#008FAD",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 3
+            },
+            {
+              "color_code": "#51EEC8",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 4
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1435/fanclub_design_images/257984/fanclub_designs.site_icon_image_path?time=1797916905",
+        "full_screen_menu_color_code": "#ffffff",
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1435/fanclub_design_images/257983/fanclub_designs.logo_image_path?time=1797916889",
+        "fanclub_design_sub_page_title": null,
+        "fanclub_footer_snses": [],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "テスト20261222",
+      "thumbnail_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1435/fanclub_design_images/257986/fanclub_designs.thumbnail_image_path?time=1797916926",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01435",
+      "hash_tag": null,
+      "content_provider": {
+        "copyright": "提供：株式会社テスト",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "ニコニコチャンネルプラス"
+        }
+      },
+      "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1435/fanclub_design_images/257985/fanclub_designs.favicon_image_path?time=1797916917",
       "description": null
     },
     "generate": true

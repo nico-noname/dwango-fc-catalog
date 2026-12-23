@@ -25,8 +25,8 @@ export const PLATFORMS: Platform[] = [
   { domain: "sapocia.com", label: "Sapocia", slug: "sapocia", color: "#F15BA6", tagColor: "#f15ba6", apiBase: "https://api.sapocia.com" },
   { domain: "audee-membership.jp", label: "Audee", slug: "audee", color: "#000080", tagColor: "#000080", apiBase: "https://api.audee-membership.jp" },
   { domain: "bayfm-channel.jp", label: "Bayfm", slug: "bayfm", color: "#000080", tagColor: "#ffd700", apiBase: "https://api.bayfm-channel.jp" },
-  { domain: "tunku.jp", label: "Tunku", slug: "tunku", color: "#7D3C98", tagColor: "#7d3c98", apiBase: "https://api.tunku.jp" },
-  { domain: "stardust-web.com", label: "Stardust", slug: "stardust", color: "#0E7C7B", tagColor: "#0e7c7b", apiBase: "https://api.stardust-web.com" },
+  { domain: "tunku.jp", label: "Tunku", slug: "tunku", color: "#14A4AD", tagColor: "#14a4ad", apiBase: "https://api.tunku.jp" },
+  { domain: "stardust-web.com", label: "Stardust", slug: "stardust", color: "#333333", tagColor: "#333333", apiBase: "https://api.stardust-web.com" },
 ];
 
 export const CUSTOM_PLATFORM = {

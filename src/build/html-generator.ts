@@ -14,6 +14,18 @@ const escapeHtml = (str: string): string => {
   return str.replace(/[&<>\"']/g, (m) => map[m]);
 };
 
+// API-supplied URLs go into href/src attributes: only http(s) may pass,
+// so a javascript: (or data:) value can never become a live link.
+function safeUrl(src: string | null | undefined): string | null {
+  if (!src) return null;
+  try {
+    const u = new URL(src.startsWith("//") ? `https:${src}` : src);
+    return u.protocol === "http:" || u.protocol === "https:" ? u.toString() : null;
+  } catch {
+    return null;
+  }
+}
+
 function resolvePlatform(hostname: string): { label: string; color: string; slug: string } {
   const platform = getPlatformForHost(hostname);
   if (!platform) return { label: CUSTOM_PLATFORM.label, color: CUSTOM_PLATFORM.color, slug: CUSTOM_PLATFORM.slug };
@@ -30,9 +42,15 @@ export function generateCardsHtml(targetChannels: Channel[]): string {
       const url = new URL(c.url);
       const platform = resolvePlatform(url.hostname);
       const details = d.design_color_theme?.design_color_theme_details;
-      const color = Array.isArray(details)
-        ? (details.find((x) => x.design_color_type?.id === 1)?.color_code ?? platform.color)
-        : platform.color;
+      const designColor = Array.isArray(details)
+        ? details.find((x) => x.design_color_type?.id === 1)?.color_code
+        : undefined;
+      // color_code lands in a style attribute; only a plain hex colour passes.
+      const color =
+        designColor && /^#(?:[0-9a-fA-F]{3,4}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/.test(designColor)
+          ? designColor
+          : platform.color;
+      const cardUrl = escapeHtml(safeUrl(c.url) ?? "#");
       const plat = platform.slug;
 
       const tags = (s.site_hashtags?.[0]?.hashtag_name ?? "")
@@ -46,32 +64,29 @@ export function generateCardsHtml(targetChannels: Channel[]): string {
       const sns = (d.fanclub_footer_snses ?? [])
         .map(
           (x) =>
-            `<a href="${x.sns_page_url ?? "#"}" target="_blank" rel="noreferrer" class="sns-link">${escapeHtml(x.fanclub_sns?.display_name ?? "")}</a>`,
+            `<a href="${escapeHtml(safeUrl(x.sns_page_url) ?? "#")}" target="_blank" rel="noreferrer" class="sns-link">${escapeHtml(x.fanclub_sns?.display_name ?? "")}</a>`,
         )
         .join("");
 
       const fmt = (src: string | null | undefined, params: Record<string, string | null>): string => {
-        if (!src) return "";
-        try {
-          const u = new URL(src);
-          Object.entries(params).forEach(([k, v]) => {
-            if (v == null) u.searchParams.delete(k);
-            else u.searchParams.set(k, v);
-          });
-          return u.toString();
-        } catch {
-          return src;
-        }
+        const safe = safeUrl(src);
+        if (!safe) return "";
+        const u = new URL(safe);
+        Object.entries(params).forEach(([k, v]) => {
+          if (v == null) u.searchParams.delete(k);
+          else u.searchParams.set(k, v);
+        });
+        return u.toString();
       };
 
       const mainImg = fmt(s.thumbnail_image_url ?? d.logo_image_url, { time: null, height: "400" });
       const iconImg = fmt(d.app_icon_url ?? s.favicon_url, { time: null, height: "100" });
 
       const mainHtml = mainImg
-        ? `<img src="${mainImg}" loading="lazy" decoding="async" width="640" height="360" alt="${escapeHtml(c.name)}" class="main-img">`
+        ? `<img src="${escapeHtml(mainImg)}" loading="lazy" decoding="async" width="640" height="360" alt="${escapeHtml(c.name)}" class="main-img">`
         : '<span class="no-img">No Image</span>';
       const iconHtml = iconImg
-        ? `<img src="${iconImg}" loading="lazy" decoding="async" width="100" height="100" alt="" class="icon">`
+        ? `<img src="${escapeHtml(iconImg)}" loading="lazy" decoding="async" width="100" height="100" alt="" class="icon">`
         : '<span class="icon no-img"></span>';
 
       const kw = escapeHtml(
@@ -92,21 +107,21 @@ export function generateCardsHtml(targetChannels: Channel[]): string {
       // Fav/hide buttons overlay the image's top-right corner on hover
       // (always visible on touch screens), so they never disturb the
       // header tags or block the image link.
-      const cardActions = `<span class="card-actions"><button type="button" class="${CONFIG.DOM.CLASSES.FAV_BTN}" ${CONFIG.DOM.ATTRS.ID}="${c.id}" aria-pressed="false" aria-label="お気に入りに追加">★</button><button type="button" class="${CONFIG.DOM.CLASSES.HIDE_BTN}" ${CONFIG.DOM.ATTRS.ID}="${c.id}" aria-label="非表示にする">✕</button></span>`;
+      const cardActions = `<span class="card-actions"><button type="button" class="${CONFIG.DOM.CLASSES.FAV_BTN}" ${CONFIG.DOM.ATTRS.ID}="${escapeHtml(String(c.id))}" aria-pressed="false" aria-label="お気に入りに追加">★</button><button type="button" class="${CONFIG.DOM.CLASSES.HIDE_BTN}" ${CONFIG.DOM.ATTRS.ID}="${escapeHtml(String(c.id))}" aria-label="非表示にする">✕</button></span>`;
       return `
-<li${idAttr} class="${CONFIG.DOM.CLASSES.CARD}" ${CONFIG.DOM.ATTRS.ID}="${c.id}" ${CONFIG.DOM.ATTRS.PLATFORM}="${plat}" ${CONFIG.DOM.ATTRS.SEARCH_TEXT}="${kw}" style="--brand-color: ${color}">
+<li${idAttr} class="${CONFIG.DOM.CLASSES.CARD}" ${CONFIG.DOM.ATTRS.ID}="${escapeHtml(String(c.id))}" ${CONFIG.DOM.ATTRS.PLATFORM}="${plat}" ${CONFIG.DOM.ATTRS.SEARCH_TEXT}="${kw}" style="--brand-color: ${color}">
   <div class="card-link-wrapper">
-    <a href="${c.url}" target="_blank" rel="noreferrer" class="card-img-link">
+    <a href="${cardUrl}" target="_blank" rel="noreferrer" class="card-img-link">
       <div class="card-img-container">${mainHtml}</div>
     </a>
     ${cardActions}
     <div class="card-body">
       <div class="card-header">
         <span class="tag tag-platform ${plat}">${platform.label}</span>
-        <span class="tag tag-id">#${c.id}</span>
+        <span class="tag tag-id">#${escapeHtml(String(c.id))}</span>
         ${siteTags}
       </div>
-      <a href="${c.url}" target="_blank" rel="noreferrer" class="card-title-link">
+      <a href="${cardUrl}" target="_blank" rel="noreferrer" class="card-title-link">
         <div class="card-title">${iconHtml}<span>${escapeHtml(c.name)}</span></div>
       </a>
       <div class="card-sns">${sns}</div>
@@ -165,5 +180,7 @@ ${domConfig}
 <main><ul class="grid" id="${CONFIG.DOM.IDS.GRID_CONTAINER}" tabindex="-1">${cardsHtml}</ul></main>`.trim();
 
   const template = await readFile(CONFIG.PATHS.ASSETS.TEMPLATE, "utf-8");
-  return template.replace(CONFIG.TOKENS.BODY, body);
+  // Function form: a channel name containing $` or $& must not expand
+  // into template text.
+  return template.replace(CONFIG.TOKENS.BODY, () => body);
 }

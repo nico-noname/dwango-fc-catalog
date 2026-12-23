@@ -1,4 +1,4 @@
-// Single source of truth for the seven fanclub platforms: API sources,
+// Single source of truth for the eight fanclub platforms: API sources,
 // card colours, tag colours and filter buttons all derive from this
 // list. `color` is the brand colour; `tagColor` is the .tag-platform
 // background colour. They differ for Bayfm: its brand colour is navy
@@ -26,6 +26,7 @@ export const PLATFORMS: Platform[] = [
   { domain: "audee-membership.jp", label: "Audee", slug: "audee", color: "#000080", tagColor: "#000080", apiBase: "https://api.audee-membership.jp" },
   { domain: "bayfm-channel.jp", label: "Bayfm", slug: "bayfm", color: "#000080", tagColor: "#ffd700", apiBase: "https://api.bayfm-channel.jp" },
   { domain: "tunku.jp", label: "Tunku", slug: "tunku", color: "#7D3C98", tagColor: "#7d3c98", apiBase: "https://api.tunku.jp" },
+  { domain: "stardust-web.com", label: "Stardust", slug: "stardust", color: "#0E7C7B", tagColor: "#0e7c7b", apiBase: "https://api.stardust-web.com" },
 ];
 
 export const CUSTOM_PLATFORM = {

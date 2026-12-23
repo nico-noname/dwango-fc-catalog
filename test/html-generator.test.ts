@@ -106,6 +106,52 @@ test("generateCardsHtml: channel names are HTML-escaped", () => {
   assert.ok(html.includes("&lt;script&gt;alert(1)&lt;/script&gt;"));
 });
 
+test("generateCardsHtml: API values cannot break out of attributes or inject schemes", () => {
+  const html = generateCardsHtml([
+    mockChannel({
+      // Runtime data is untyped JSON; a hostile/broken payload must not
+      // reach the page as markup.
+      id: '1" onmouseover="alert(1)' as unknown as number,
+      url: "javascript:alert(1)",
+      raw: {
+        fanclub_code: 'x" onclick="alert(1)',
+        thumbnail_image_url: 'https://img.example.com/t.jpg" onerror="alert(1)',
+        current_fanclub_design: {
+          app_icon_url: "data:image/svg+xml,<svg onload=alert(1)>",
+          design_color_theme: {
+            design_color_theme_details: [
+              { design_color_type: { id: 1 }, color_code: 'red" onmouseover="alert(1)' },
+            ],
+          },
+          fanclub_footer_snses: [
+            { sns_page_url: "javascript:alert(1)", fanclub_sns: { display_name: "X" } },
+            {
+              sns_page_url: 'https://x.com/foo" onclick="alert(1)',
+              fanclub_sns: { display_name: "Y" },
+            },
+          ],
+        },
+      },
+    }),
+  ]);
+  assert.ok(!html.includes('href="javascript:'));
+  assert.ok(!html.includes('onerror="'));
+  assert.ok(!html.includes('onclick="'));
+  assert.ok(!html.includes('onmouseover="'));
+  assert.ok(!html.includes("data:image"));
+  // Bad colour falls back to the platform (Custom) colour.
+  assert.ok(html.includes("--brand-color: #FFD700"));
+  // Card and SNS links degrade to "#" instead of a live javascript: href.
+  assert.ok(html.includes('href="#"'));
+});
+
+test("buildFullPage: $` in a channel name does not duplicate the template head", async () => {
+  const html = await buildFullPage(generateCardsHtml([mockChannel({ name: "a$`b$&c" })]));
+  assert.equal(html.split("<!DOCTYPE html>").length - 1, 1);
+  assert.equal(html.split("</head>").length - 1, 1);
+  assert.ok(html.includes("a$`b$&amp;c"));
+});
+
 test("buildFullPage: toolbar, landmarks and filter buttons", async () => {
   const html = await buildFullPage(generateCardsHtml([mockChannel()]));
   assert.ok(html.includes("<!DOCTYPE html>"));

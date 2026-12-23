@@ -7,7 +7,7 @@ import { CUSTOM_DOMAINS, parseCustomDomains } from "../src/data/custom-domains.t
 test("platforms: slugs and domains are unique", () => {
   assert.equal(new Set(PLATFORMS.map((p) => p.slug)).size, PLATFORMS.length);
   assert.equal(new Set(PLATFORMS.map((p) => p.domain)).size, PLATFORMS.length);
-  assert.equal(PLATFORMS.length, 7);
+  assert.equal(PLATFORMS.length, 8);
 });
 
 test("platforms: exact-hostname lookup", () => {
@@ -25,7 +25,7 @@ test("platforms: every filter slug has a tag colour", () => {
     ...PLATFORMS.map((p) => [p.slug, p.tagColor] as const),
     [CUSTOM_PLATFORM.slug, CUSTOM_PLATFORM.tagColor],
   ]);
-  for (const slug of ["nicoplus", "sheeta", "qlover", "sapocia", "audee", "bayfm", "tunku", "custom"]) {
+  for (const slug of ["nicoplus", "sheeta", "qlover", "sapocia", "audee", "bayfm", "tunku", "stardust", "custom"]) {
     assert.ok(tagColors.get(slug), `missing tag colour for ${slug}`);
   }
 });

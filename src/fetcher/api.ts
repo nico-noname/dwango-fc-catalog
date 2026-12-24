@@ -12,24 +12,14 @@ interface PageBaseInfoResponse {
   data?: { fanclub_site?: FanclubSite };
 }
 
+// A failed provider list must abort the run: treating it as "no
+// channels" would publish a catalog missing that platform and
+// overwrite the cache without its entries. Throwing leaves the
+// previous site and cache untouched; the next run retries.
 async function fetchJson(url: string, fetchFn: FetchLike): Promise<unknown> {
-  let res: Response;
-  try {
-    res = await fetchFn(url);
-  } catch (error) {
-    console.warn(`[Fetch] Network error: ${url}`, error);
-    return { data: { content_providers: [] } };
-  }
-  if (!res.ok) {
-    console.warn(`[Fetch] HTTP ${res.status}: ${url}`);
-    return { data: { content_providers: [] } };
-  }
-  try {
-    return (await res.json()) as unknown;
-  } catch {
-    console.warn(`[Fetch] Invalid JSON: ${url}`);
-    return { data: { content_providers: [] } };
-  }
+  const res = await fetchFn(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status}: ${url}`);
+  return (await res.json()) as unknown;
 }
 
 export async function fetchApiProviders(
@@ -39,15 +29,44 @@ export async function fetchApiProviders(
   const results = await Promise.all(
     apiSources.map((base) => fetchJson(`${base}/fc/content_providers/channels`, fetchFn)),
   );
-  return results.flatMap((res) => (res as ProvidersResponse)?.data?.content_providers ?? []);
+  return results.flatMap((res, i) => {
+    const providers = (res as ProvidersResponse)?.data?.content_providers;
+    if (!Array.isArray(providers)) {
+      throw new Error(`No content_providers array from ${apiSources[i]}`);
+    }
+    return providers;
+  });
+}
+
+/**
+ * An api_base_url/api_endpoint comes from a remote settings.json or
+ * provider list, so only follow it when it is a plain https URL on a
+ * public hostname (no credentials, IP literal, or localhost).
+ */
+export function isSafeApiBase(value: unknown): value is string {
+  if (typeof value !== "string") return false;
+  let url: URL;
+  try {
+    url = new URL(value);
+  } catch {
+    return false;
+  }
+  return (
+    url.protocol === "https:" &&
+    !url.username &&
+    !url.password &&
+    url.hostname !== "localhost" &&
+    !/^[\d.]+$/.test(url.hostname) &&
+    !url.hostname.includes(":")
+  );
 }
 
 /**
  * Detail endpoint base URL for a provider: the api_endpoint from the
- * site's settings.json if present, else https://api.<host>/fc.
+ * site's settings.json if present and safe, else https://api.<host>/fc.
  */
 export function providerBaseUrl(p: ContentProvider): string {
-  if (p.api_endpoint) return p.api_endpoint.replace(/\/$/, "");
+  if (isSafeApiBase(p.api_endpoint)) return p.api_endpoint.replace(/\/$/, "");
   return `https://api.${new URL(p.domain).hostname}/fc`;
 }
 

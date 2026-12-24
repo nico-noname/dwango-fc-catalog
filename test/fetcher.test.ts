@@ -76,7 +76,8 @@ test("fetchChannels: second run reuses the cache and skips detail fetches", asyn
     if (url.endsWith("/fanclub_sites/10/page_base_info")) return jsonResponse(detailPayload(1, "Chan One"));
     return jsonResponse(detailPayload(2, "Chan Two"));
   });
-  const opts = { fetchFn, dataFile, apiSources: [API], customDomains: [], batchDelayMs: 0 };
+  // 2026-12-24 is revalidation slice 0, so ids 1 and 2 are not due.
+  const opts = { fetchFn, dataFile, apiSources: [API], customDomains: [], batchDelayMs: 0, today: new Date(2026, 11, 24) };
   await fetchChannels(opts);
   assert.equal(detailCalls, 2);
   detailCalls = 0;
@@ -105,17 +106,65 @@ test("fetchChannels: failed detail fetch becomes a 取得失敗 entry, others co
   assert.equal(channels[1].generate, false);
 });
 
-test("fetchChannels: API error returns an empty list instead of throwing", async () => {
+test("fetchChannels: API error aborts and leaves the cache untouched", async () => {
   const dataFile = await tmpDataFile();
-  const fetchFn = stubFetch(() => jsonResponse({ data: { content_providers: [] } }, 500));
+  const seed = [{ id: 1, name: "Cached", url: "https://a.example.com", raw: {}, generate: true }];
+  const { writeFile } = await import("node:fs/promises");
+  await writeFile(dataFile, JSON.stringify(seed));
+  const fetchFn = stubFetch(() => jsonResponse({ error: "boom" }, 500));
+  await assert.rejects(
+    fetchChannels({ fetchFn, dataFile, apiSources: [API], customDomains: [], batchDelayMs: 0 }),
+    /HTTP 500/,
+  );
+  assert.deepEqual(JSON.parse(await readFile(dataFile, "utf-8")), seed);
+});
+
+test("fetchChannels: due cache entries are revalidated, failure keeps the cache", async () => {
+  const dataFile = await tmpDataFile();
+  let renamed = false;
+  let failDetail = false;
+  const fetchFn = stubFetch((url) => {
+    if (url === `${API}/fc/content_providers/channels`) return jsonResponse(PROVIDERS);
+    if (failDetail) return jsonResponse({ error: "boom" }, 500);
+    if (url.endsWith("/fanclub_sites/10/page_base_info")) {
+      return jsonResponse(detailPayload(1, renamed ? "Chan One Renamed" : "Chan One"));
+    }
+    return jsonResponse(detailPayload(2, "Chan Two"));
+  });
+  const base = { fetchFn, dataFile, apiSources: [API], customDomains: [], batchDelayMs: 0 };
+  await fetchChannels({ ...base, today: new Date(2026, 11, 24) });
+  // 2026-12-25 is slice 1: id 1 is due, id 2 is not.
+  renamed = true;
+  const second = await fetchChannels({ ...base, today: new Date(2026, 11, 25) });
+  assert.equal(second[0].name, "Chan One Renamed");
+  failDetail = true;
+  const third = await fetchChannels({ ...base, today: new Date(2026, 11, 25) });
+  assert.equal(third[0].name, "Chan One Renamed");
+  assert.equal(third[0].generate, true);
+});
+
+test("fetchChannels: unsafe api_base_url is not followed", async () => {
+  const dataFile = await tmpDataFile();
+  const seen: string[] = [];
+  const fetchFn = stubFetch((url) => {
+    seen.push(url);
+    if (url === "https://custom.example.com/site/settings.json") {
+      return jsonResponse({ fanclub_site_id: 99, api_base_url: "http://169.254.169.254/latest" });
+    }
+    if (url === "https://api.custom.example.com/fc/fanclub_sites/99/page_base_info") {
+      return jsonResponse(detailPayload(99, "Custom Chan"));
+    }
+    throw new Error(`unexpected URL: ${url}`);
+  });
   const channels = await fetchChannels({
     fetchFn,
     dataFile,
-    apiSources: [API],
-    customDomains: [],
+    apiSources: [],
+    customDomains: ["https://custom.example.com"],
     batchDelayMs: 0,
   });
-  assert.deepEqual(channels, []);
+  assert.equal(channels[0].name, "Custom Chan");
+  assert.ok(seen.every((u) => !u.includes("169.254")));
 });
 
 test("fetchChannels: custom domain resolved via settings.json", async () => {

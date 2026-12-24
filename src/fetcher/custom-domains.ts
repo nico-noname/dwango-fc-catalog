@@ -1,6 +1,7 @@
 // Custom-domain resolution: a site that is not on the seven platforms
 // exposes its fanclub_site_id and api_base_url at /site/settings.json.
 import type { ContentProvider } from "../types.ts";
+import { isSafeApiBase } from "./api.ts";
 import type { FetchLike } from "./api.ts";
 
 interface SiteSettings {
@@ -45,7 +46,9 @@ export async function resolveCustomDomain(
   return {
     id,
     domain: `https://${host}`,
-    api_endpoint: settings.api_base_url,
+    // Unsafe api_base_url is dropped; providerBaseUrl falls back to
+    // https://api.<host>/fc instead of following it.
+    api_endpoint: isSafeApiBase(settings.api_base_url) ? settings.api_base_url : undefined,
     fanclub_site: { id },
   };
 }

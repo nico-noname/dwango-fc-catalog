@@ -49540,229 +49540,6 @@
     "generate": true
   },
   {
-    "id": 457,
-    "name": "i☆Ris山北早紀と茜屋日海夏の「濃厚♡ぶどうじゅ〜しゅ！」",
-    "url": "https://audee-membership.jp/iris-teambudou",
-    "raw": {
-      "ga_measurement_id": "G-BWBX1XJDW5",
-      "site_hashtags": [
-        {
-          "id": 515,
-          "hashtag_name": "アニメ・声優"
-        },
-        {
-          "id": 516,
-          "hashtag_name": "アイドル"
-        }
-      ],
-      "current_fanclub_design": {
-        "app_show_shop": false,
-        "app_cover_image_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_designs/19362/app_cover_image_path?time=1773673157",
-        "full_screen_logo_image_url": null,
-        "fanclub_menus": [
-          {
-            "id": 103546,
-            "menu_item_header": "RADIO",
-            "use_blank_target": false,
-            "article_theme": null,
-            "video_tag": "RADIO",
-            "display_order": 1,
-            "menu_item_link_url": null,
-            "fanclub_menu_item_type": {
-              "id": 2,
-              "menu_item_name": "動画"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 103547,
-            "menu_item_header": "MESSAGE",
-            "use_blank_target": true,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 2,
-            "menu_item_link_url": "https://www.tfm.co.jp/f/grape/message",
-            "fanclub_menu_item_type": {
-              "id": 1,
-              "menu_item_name": "カスタム"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 103548,
-            "menu_item_header": null,
-            "use_blank_target": false,
-            "article_theme": {
-              "theme_relative_url": "news",
-              "theme_name": "NEWS"
-            },
-            "video_tag": null,
-            "display_order": 3,
-            "menu_item_link_url": null,
-            "fanclub_menu_item_type": {
-              "id": 3,
-              "menu_item_name": "記事"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 103549,
-            "menu_item_header": "番組紹介",
-            "use_blank_target": true,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 4,
-            "menu_item_link_url": "https://audee-membership.jp/iris-teambudou/articles/news/arqAwXhDGWLcfcqBh5Wxa2bW",
-            "fanclub_menu_item_type": {
-              "id": 1,
-              "menu_item_name": "カスタム"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 103550,
-            "menu_item_header": "会員特典",
-            "use_blank_target": true,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 5,
-            "menu_item_link_url": "https://audee-membership.jp/iris-teambudou/articles/news/arJaUTwWVpLmdMdsSPmUjjyd",
-            "fanclub_menu_item_type": {
-              "id": 1,
-              "menu_item_name": "カスタム"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          }
-        ],
-        "design_color_theme": {
-          "id": 7084,
-          "design_color_theme_details": [
-            {
-              "color_code": "#225db7",
-              "design_color_type": {
-                "type_name": "プライマリーカラー",
-                "id": 1
-              },
-              "id": 28361
-            },
-            {
-              "color_code": "#225db7",
-              "design_color_type": {
-                "type_name": "アクセントカラー",
-                "id": 2
-              },
-              "id": 28362
-            },
-            {
-              "color_code": "#ec6e07",
-              "design_color_type": {
-                "type_name": "グラデーション開始色",
-                "id": 3
-              },
-              "id": 28363
-            },
-            {
-              "color_code": "#ffb500",
-              "design_color_type": {
-                "type_name": "グラデーション終了色",
-                "id": 4
-              },
-              "id": 28364
-            }
-          ]
-        },
-        "design_global_menu_font": {
-          "font_name": "デフォルト",
-          "is_japanese_supported": true,
-          "css_url": null
-        },
-        "design_elevation": {
-          "material_ui_code": "shadow",
-          "id": 1,
-          "object_elevation_style_name": "シャドウ"
-        },
-        "design_header_font": {
-          "id": 7,
-          "font_name": "Train One",
-          "is_japanese_supported": true,
-          "css_url": null
-        },
-        "app_icon_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_designs/19362/app_icon_path?time=1773673156",
-        "full_screen_menu_color_code": null,
-        "design_background": {
-          "id": 2,
-          "color_code": "#000000",
-          "background_color_name": "ブラック"
-        },
-        "design_drawer_menu": {
-          "id": 1,
-          "menu_name": "テーマ1（デフォルト）"
-        },
-        "fanclub_design_customlink_details": [],
-        "logo_image_url": null,
-        "fanclub_design_sub_page_title": {
-          "vod_title": "コンテンツ",
-          "live_title": "生配信",
-          "application_form_title": null
-        },
-        "fanclub_footer_snses": [
-          {
-            "fanclub_sns": {
-              "display_name": "X(旧Twitter)",
-              "icon_image_path": "",
-              "id": 1
-            },
-            "id": 36424,
-            "sns_page_url": "https://twitter.com/iris_official_"
-          }
-        ],
-        "design_shape": {
-          "id": 1,
-          "shape_name": "ラウンド"
-        }
-      },
-      "fanclub_site_name": "i☆Ris山北早紀と茜屋日海夏の「濃厚♡ぶどうじゅ〜しゅ！」",
-      "thumbnail_image_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_sites/457/thumbnail_image_path?time=1764120310",
-      "gtm_container_id": null,
-      "facebook_app_id": null,
-      "fanclub_code": "FCS00457",
-      "hash_tag": "#ぶどうしゅ",
-      "content_provider": {
-        "copyright": "Copyright © TOKYO FM Broadcasting Co., Ltd. All rights reserved.",
-        "service_provider": "© DWANGO Co., Ltd.",
-        "shop_url": null,
-        "fanclub_release_status": {
-          "fanclub_release_status_type": {
-            "id": 4
-          }
-        }
-      },
-      "fanclub_group": {
-        "primary_content_provider": {
-          "fanclub_site_name": "Podcasts Membership"
-        }
-      },
-      "favicon_url": null,
-      "description": "デビュー10周年プロジェクト進行中の5人組ユニットi☆Ris。メンバーの山北早紀と茜屋日海夏のふたりがディープなトークをお届けする番組！i☆Risの活動を盛り上げるべく、ユニークな企画にもチャレンジしながら、チームぶどうのふたりが（※メンバーカラーが緑の山北と紫の茜屋をあわせた呼称）、大好きなお酒を酌み交わしながら深夜ならではの濃厚トークを展開！水曜日の深夜、あなたもぶどうじゅ〜しゅに酔いしれちゃってください♡"
-    },
-    "generate": true
-  },
-  {
     "id": 458,
     "name": "和田雅成のオレナリにやってます",
     "url": "https://audee-membership.jp/wada-masanari",
@@ -50704,7 +50481,7 @@
         "shop_url": null,
         "fanclub_release_status": {
           "fanclub_release_status_type": {
-            "id": 3
+            "id": 4
           }
         }
       },
@@ -75275,217 +75052,6 @@
     "generate": true
   },
   {
-    "id": 693,
-    "name": "オツデス。トゥーエフイー",
-    "url": "https://nicochannel.jp/otsudesu-2xfe",
-    "raw": {
-      "ga_measurement_id": null,
-      "site_hashtags": [
-        {
-          "id": 543,
-          "hashtag_name": "アイドル"
-        }
-      ],
-      "current_fanclub_design": {
-        "app_show_shop": false,
-        "app_cover_image_url": null,
-        "full_screen_logo_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_designs/20712/full_screen_logo_image_path?time=1776919264",
-        "fanclub_menus": [
-          {
-            "id": 93425,
-            "menu_item_header": null,
-            "use_blank_target": false,
-            "article_theme": {
-              "theme_relative_url": "news",
-              "theme_name": "NEWS"
-            },
-            "video_tag": null,
-            "display_order": 1,
-            "menu_item_link_url": null,
-            "fanclub_menu_item_type": {
-              "id": 3,
-              "menu_item_name": "記事"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 93426,
-            "menu_item_header": "Live Stream",
-            "use_blank_target": false,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 2,
-            "menu_item_link_url": null,
-            "fanclub_menu_item_type": {
-              "id": 4,
-              "menu_item_name": "生放送"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 93427,
-            "menu_item_header": "Movie",
-            "use_blank_target": false,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 3,
-            "menu_item_link_url": null,
-            "fanclub_menu_item_type": {
-              "id": 2,
-              "menu_item_name": "動画"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 93428,
-            "menu_item_header": "2xFE Official",
-            "use_blank_target": false,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 1,
-            "menu_item_link_url": "https://2xfe.com/news/index.html",
-            "fanclub_menu_item_type": {
-              "id": 1,
-              "menu_item_name": "カスタム"
-            },
-            "fanclub_menu_type": {
-              "id": 2,
-              "name": "フッター"
-            }
-          }
-        ],
-        "design_color_theme": {
-          "id": 1,
-          "design_color_theme_details": [
-            {
-              "color_code": "#5D54C0",
-              "design_color_type": {
-                "type_name": "プライマリーカラー",
-                "id": 1
-              },
-              "id": 1
-            },
-            {
-              "color_code": "#B752F2",
-              "design_color_type": {
-                "type_name": "アクセントカラー",
-                "id": 2
-              },
-              "id": 2
-            },
-            {
-              "color_code": "#008FAD",
-              "design_color_type": {
-                "type_name": "グラデーション開始色",
-                "id": 3
-              },
-              "id": 3
-            },
-            {
-              "color_code": "#51EEC8",
-              "design_color_type": {
-                "type_name": "グラデーション終了色",
-                "id": 4
-              },
-              "id": 4
-            }
-          ]
-        },
-        "design_global_menu_font": {
-          "font_name": "デフォルト",
-          "is_japanese_supported": true,
-          "css_url": null
-        },
-        "design_elevation": {
-          "material_ui_code": "shadow",
-          "id": 1,
-          "object_elevation_style_name": "シャドウ"
-        },
-        "design_header_font": {
-          "id": 1,
-          "font_name": "デフォルト",
-          "is_japanese_supported": true,
-          "css_url": null
-        },
-        "app_icon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_designs/20712/app_icon_path?time=1776919264",
-        "full_screen_menu_color_code": "#5D54C0",
-        "design_background": {
-          "id": 1,
-          "color_code": "#ffffff",
-          "background_color_name": "ホワイト"
-        },
-        "design_drawer_menu": {
-          "id": 1,
-          "menu_name": "テーマ1（デフォルト）"
-        },
-        "fanclub_design_customlink_details": [],
-        "logo_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_designs/20712/logo_image_path?time=1776919264",
-        "fanclub_design_sub_page_title": {
-          "vod_title": "",
-          "live_title": "",
-          "application_form_title": ""
-        },
-        "fanclub_footer_snses": [
-          {
-            "fanclub_sns": {
-              "display_name": "X(旧Twitter)",
-              "icon_image_path": "",
-              "id": 1
-            },
-            "id": 32926,
-            "sns_page_url": "https://x.com/otsudesu_2xfe"
-          },
-          {
-            "fanclub_sns": {
-              "display_name": "YouTube",
-              "icon_image_path": "",
-              "id": 2
-            },
-            "id": 32927,
-            "sns_page_url": "https://www.youtube.com/@2xFE_official/streams"
-          }
-        ],
-        "design_shape": {
-          "id": 1,
-          "shape_name": "ラウンド"
-        }
-      },
-      "fanclub_site_name": "オツデス。トゥーエフイー",
-      "thumbnail_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/693/fanclub_design_images/253053/fanclub_designs.thumbnail_image_path?time=1782533193",
-      "gtm_container_id": null,
-      "facebook_app_id": null,
-      "fanclub_code": "FCS00693",
-      "hash_tag": "#オツデス #トゥーエフイー #2xFE",
-      "content_provider": {
-        "copyright": "提供：株式会社Candee",
-        "service_provider": null,
-        "shop_url": null,
-        "fanclub_release_status": {
-          "fanclub_release_status_type": {
-            "id": 4
-          }
-        }
-      },
-      "fanclub_group": {
-        "primary_content_provider": {
-          "fanclub_site_name": "ニコニコチャンネルプラス"
-        }
-      },
-      "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/693/favicon_path?time=1748254383",
-      "description": "公式Youtubeチャンネルで大人気だった番組「オツデス。トゥーエフイー」。\n新たに再スタート！バラエティ豊かな内容でお届けしています。"
-    },
-    "generate": true
-  },
-  {
     "id": 696,
     "name": "にぃちゃんねる",
     "url": "https://nicochannel.jp/niichannel",
@@ -83414,259 +82980,6 @@
       },
       "favicon_url": null,
       "description": "小原好美さんがお仕事のこと、プライベートなことなど様々なことについてゆっくりのんびりとお話ししていく３０分。\n日曜の夜は、小原さんのおしゃべりで“ココロおきなく”お楽しみください♪\n\n■放送日時\nQloveR「超!A&G+ チャンネル」毎週火曜日21:00〜21:30 \n文化放送（FM91.6／AM1134） 毎週火曜日27:30〜28:00"
-    },
-    "generate": true
-  },
-  {
-    "id": 753,
-    "name": "夕実＆梨沙のラフストーリーは突然に",
-    "url": "https://qlover.jp/lst",
-    "raw": {
-      "ga_measurement_id": null,
-      "site_hashtags": [
-        {
-          "id": 1320,
-          "hashtag_name": "声優"
-        }
-      ],
-      "current_fanclub_design": {
-        "app_show_shop": false,
-        "app_cover_image_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_designs/21544/app_cover_image_path?time=1780053345",
-        "full_screen_logo_image_url": null,
-        "fanclub_menus": [
-          {
-            "id": 103013,
-            "menu_item_header": null,
-            "use_blank_target": false,
-            "article_theme": {
-              "theme_relative_url": "news",
-              "theme_name": "NEWS"
-            },
-            "video_tag": null,
-            "display_order": 1,
-            "menu_item_link_url": null,
-            "fanclub_menu_item_type": {
-              "id": 3,
-              "menu_item_name": "記事"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 103014,
-            "menu_item_header": null,
-            "use_blank_target": false,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 2,
-            "menu_item_link_url": null,
-            "fanclub_menu_item_type": {
-              "id": 2,
-              "menu_item_name": "動画"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 103015,
-            "menu_item_header": null,
-            "use_blank_target": false,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 3,
-            "menu_item_link_url": null,
-            "fanclub_menu_item_type": {
-              "id": 4,
-              "menu_item_name": "生放送"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 103016,
-            "menu_item_header": "会員特典",
-            "use_blank_target": true,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 4,
-            "menu_item_link_url": "https://qlover.jp/lst/articles/news/arb4xycQyCEihMYMnB2tt5ZZ",
-            "fanclub_menu_item_type": {
-              "id": 1,
-              "menu_item_name": "カスタム"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 103017,
-            "menu_item_header": "番組について",
-            "use_blank_target": true,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 5,
-            "menu_item_link_url": "https://qlover.jp/lst/articles/news/armLorAu3jJAsJVVNagJBeVm",
-            "fanclub_menu_item_type": {
-              "id": 1,
-              "menu_item_name": "カスタム"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 103018,
-            "menu_item_header": "【Xアカウント】内山夕実",
-            "use_blank_target": true,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 6,
-            "menu_item_link_url": "https://x.com/yuumin_uchiyama",
-            "fanclub_menu_item_type": {
-              "id": 1,
-              "menu_item_name": "カスタム"
-            },
-            "fanclub_menu_type": {
-              "id": 2,
-              "name": "フッター"
-            }
-          },
-          {
-            "id": 103019,
-            "menu_item_header": "【Instagramアカウント】種田梨沙",
-            "use_blank_target": true,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 7,
-            "menu_item_link_url": "https://www.instagram.com/tane_da_dayo/",
-            "fanclub_menu_item_type": {
-              "id": 1,
-              "menu_item_name": "カスタム"
-            },
-            "fanclub_menu_type": {
-              "id": 2,
-              "name": "フッター"
-            }
-          }
-        ],
-        "design_color_theme": {
-          "id": 8513,
-          "design_color_theme_details": [
-            {
-              "color_code": "#61a143",
-              "design_color_type": {
-                "type_name": "プライマリーカラー",
-                "id": 1
-              },
-              "id": 34085
-            },
-            {
-              "color_code": "#e56c9e",
-              "design_color_type": {
-                "type_name": "アクセントカラー",
-                "id": 2
-              },
-              "id": 34086
-            },
-            {
-              "color_code": "#76ca4e",
-              "design_color_type": {
-                "type_name": "グラデーション開始色",
-                "id": 3
-              },
-              "id": 34087
-            },
-            {
-              "color_code": "#25afdb",
-              "design_color_type": {
-                "type_name": "グラデーション終了色",
-                "id": 4
-              },
-              "id": 34088
-            }
-          ]
-        },
-        "design_global_menu_font": {
-          "font_name": "デフォルト",
-          "is_japanese_supported": true,
-          "css_url": null
-        },
-        "design_elevation": {
-          "material_ui_code": "shadow",
-          "id": 1,
-          "object_elevation_style_name": "シャドウ"
-        },
-        "design_header_font": {
-          "id": 1,
-          "font_name": "デフォルト",
-          "is_japanese_supported": true,
-          "css_url": null
-        },
-        "app_icon_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_designs/21544/app_icon_path?time=1780053345",
-        "full_screen_menu_color_code": null,
-        "design_background": {
-          "id": 2,
-          "color_code": "#000000",
-          "background_color_name": "ブラック"
-        },
-        "design_drawer_menu": {
-          "id": 1,
-          "menu_name": "テーマ1（デフォルト）"
-        },
-        "fanclub_design_customlink_details": [],
-        "logo_image_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_designs/21544/logo_image_path?time=1780053345",
-        "fanclub_design_sub_page_title": {
-          "vod_title": "",
-          "live_title": "",
-          "application_form_title": ""
-        },
-        "fanclub_footer_snses": [
-          {
-            "fanclub_sns": {
-              "display_name": "X(旧Twitter)",
-              "icon_image_path": "",
-              "id": 1
-            },
-            "id": 36271,
-            "sns_page_url": "https://x.com/lst_qr"
-          }
-        ],
-        "design_shape": {
-          "id": 1,
-          "shape_name": "ラウンド"
-        }
-      },
-      "fanclub_site_name": "夕実＆梨沙のラフストーリーは突然に",
-      "thumbnail_image_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_sites/753/thumbnail_image_path?time=1742903978",
-      "gtm_container_id": null,
-      "facebook_app_id": null,
-      "fanclub_code": "FCS00753",
-      "hash_tag": "#ゆみりさ",
-      "content_provider": {
-        "copyright": "(C) Nippon Cultural Broadcasting Inc.All rights reserved.",
-        "service_provider": "© DWANGO Co., Ltd.",
-        "shop_url": null,
-        "fanclub_release_status": {
-          "fanclub_release_status_type": {
-            "id": 4
-          }
-        }
-      },
-      "fanclub_group": {
-        "primary_content_provider": {
-          "fanclub_site_name": "QloveR"
-        }
-      },
-      "favicon_url": null,
-      "description": "「夕実＆梨沙のラフストーリーは突然に」は、いい塩梅に素敵な女性になった私たちが、\n『大人の女性とはこういうものだ！』というのを、時に魅せつけ、時に素直に学んでいく「番組」です。\n\n■放送日時\nQloveR「超!A&G+」チャンネル 毎週水曜日21:00〜21:30 \n文化放送（FM91.6／AM1134）毎週水曜日27:30〜28:00"
     },
     "generate": true
   },
@@ -96225,209 +95538,6 @@
       },
       "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/837/favicon_path?time=1755937589",
       "description": "「はしごのみ」は、A.B.C-Zの橋本良亮と五関晃一2人の冠番組です。"
-    },
-    "generate": true
-  },
-  {
-    "id": 838,
-    "name": "占いルーム　BARマロード",
-    "url": "https://nicochannel.jp/marrod",
-    "raw": {
-      "ga_measurement_id": null,
-      "site_hashtags": [
-        {
-          "id": 756,
-          "hashtag_name": "生活／趣味／自己啓発"
-        }
-      ],
-      "current_fanclub_design": {
-        "app_show_shop": false,
-        "app_cover_image_url": null,
-        "full_screen_logo_image_url": null,
-        "fanclub_menus": [
-          {
-            "id": 69266,
-            "menu_item_header": null,
-            "use_blank_target": false,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 1,
-            "menu_item_link_url": null,
-            "fanclub_menu_item_type": {
-              "id": 2,
-              "menu_item_name": "動画"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 69267,
-            "menu_item_header": null,
-            "use_blank_target": false,
-            "article_theme": null,
-            "video_tag": null,
-            "display_order": 2,
-            "menu_item_link_url": null,
-            "fanclub_menu_item_type": {
-              "id": 4,
-              "menu_item_name": "生放送"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          },
-          {
-            "id": 69268,
-            "menu_item_header": null,
-            "use_blank_target": false,
-            "article_theme": {
-              "theme_relative_url": "news",
-              "theme_name": "NEWS"
-            },
-            "video_tag": null,
-            "display_order": 3,
-            "menu_item_link_url": null,
-            "fanclub_menu_item_type": {
-              "id": 3,
-              "menu_item_name": "記事"
-            },
-            "fanclub_menu_type": {
-              "id": 1,
-              "name": "ヘッダー"
-            }
-          }
-        ],
-        "design_color_theme": {
-          "id": 1,
-          "design_color_theme_details": [
-            {
-              "color_code": "#5D54C0",
-              "design_color_type": {
-                "type_name": "プライマリーカラー",
-                "id": 1
-              },
-              "id": 1
-            },
-            {
-              "color_code": "#B752F2",
-              "design_color_type": {
-                "type_name": "アクセントカラー",
-                "id": 2
-              },
-              "id": 2
-            },
-            {
-              "color_code": "#008FAD",
-              "design_color_type": {
-                "type_name": "グラデーション開始色",
-                "id": 3
-              },
-              "id": 3
-            },
-            {
-              "color_code": "#51EEC8",
-              "design_color_type": {
-                "type_name": "グラデーション終了色",
-                "id": 4
-              },
-              "id": 4
-            }
-          ]
-        },
-        "design_global_menu_font": {
-          "font_name": "デフォルト",
-          "is_japanese_supported": true,
-          "css_url": null
-        },
-        "design_elevation": {
-          "material_ui_code": "shadow",
-          "id": 1,
-          "object_elevation_style_name": "シャドウ"
-        },
-        "design_header_font": {
-          "id": 1,
-          "font_name": "デフォルト",
-          "is_japanese_supported": true,
-          "css_url": null
-        },
-        "app_icon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_designs/15313/app_icon_path?time=1752591507",
-        "full_screen_menu_color_code": null,
-        "design_background": {
-          "id": 1,
-          "color_code": "#ffffff",
-          "background_color_name": "ホワイト"
-        },
-        "design_drawer_menu": {
-          "id": 1,
-          "menu_name": "テーマ1（デフォルト）"
-        },
-        "fanclub_design_customlink_details": [],
-        "logo_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_designs/15313/logo_image_path?time=1752591507",
-        "fanclub_design_sub_page_title": {
-          "vod_title": "",
-          "live_title": "",
-          "application_form_title": ""
-        },
-        "fanclub_footer_snses": [
-          {
-            "fanclub_sns": {
-              "display_name": "X(旧Twitter)",
-              "icon_image_path": "",
-              "id": 1
-            },
-            "id": 24249,
-            "sns_page_url": "https://x.com/marrod_apmr"
-          },
-          {
-            "fanclub_sns": {
-              "display_name": "YouTube",
-              "icon_image_path": "",
-              "id": 2
-            },
-            "id": 24250,
-            "sns_page_url": "https://www.youtube.com/@marrod_apmr"
-          },
-          {
-            "fanclub_sns": {
-              "display_name": "YouTube",
-              "icon_image_path": "",
-              "id": 2
-            },
-            "id": 24251,
-            "sns_page_url": "https://www.youtube.com/channel/UClWnDrT3brFVwhckhrbd2KA"
-          }
-        ],
-        "design_shape": {
-          "id": 1,
-          "shape_name": "ラウンド"
-        }
-      },
-      "fanclub_site_name": "占いルーム　BARマロード",
-      "thumbnail_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/838/thumbnail_image_path?time=1752589450",
-      "gtm_container_id": null,
-      "facebook_app_id": null,
-      "fanclub_code": "FCS00838",
-      "hash_tag": "#Barマロード #あんずまろん",
-      "content_provider": {
-        "copyright": "提供：合同会社アプリコットマロン",
-        "service_provider": null,
-        "shop_url": null,
-        "fanclub_release_status": {
-          "fanclub_release_status_type": {
-            "id": 4
-          }
-        }
-      },
-      "fanclub_group": {
-        "primary_content_provider": {
-          "fanclub_site_name": "ニコニコチャンネルプラス"
-        }
-      },
-      "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/838/favicon_path?time=1752589449",
-      "description": "ニコニコ動画に「占いルームBarマロード」が登場！\nあんずまろん監修の占い師たちがここに集まり、\n特別なリーディング動画や生放送をお届けします。\n\nここでしか見られない生放送は\nあなた様の知りたいことが「その場で」占ってもらえます！\n\n恋愛・仕事・人間関係…\nちょっとした迷いやモヤモヤも、\nここでヒントを見つけてみませんか？"
     },
     "generate": true
   },
@@ -124963,7 +124073,7 @@
       "fanclub_code": "FCS01051",
       "hash_tag": "#じょるじん　#帝国民　#暗黒童話と云う世界　#シン・帝国議会",
       "content_provider": {
-        "copyright": "提供：じょるじん",
+        "copyright": "提供：株式会社D.F.T.",
         "service_provider": "© DWANGO Co., Ltd.",
         "shop_url": null,
         "fanclub_release_status": {
@@ -125842,7 +124952,7 @@
         "full_screen_logo_image_url": null,
         "fanclub_menus": [
           {
-            "id": 104670,
+            "id": 105028,
             "menu_item_header": null,
             "use_blank_target": false,
             "article_theme": {
@@ -125862,7 +124972,7 @@
             }
           },
           {
-            "id": 104671,
+            "id": 105029,
             "menu_item_header": "おたよりはコチラから！",
             "use_blank_target": true,
             "article_theme": null,
@@ -125879,12 +124989,29 @@
             }
           },
           {
-            "id": 104672,
-            "menu_item_header": "もふもふペットCafe 公式サイト",
+            "id": 105030,
+            "menu_item_header": "公式サイト",
             "use_blank_target": true,
             "article_theme": null,
             "video_tag": null,
             "display_order": 3,
+            "menu_item_link_url": "https://mofucafe.xii.jp/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105031,
+            "menu_item_header": "もふもふペットCafe 公式サイト",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
             "menu_item_link_url": "https://mofucafe.xii.jp/",
             "fanclub_menu_item_type": {
               "id": 1,
@@ -125960,7 +125087,14 @@
           "id": 1,
           "menu_name": "テーマ1（デフォルト）"
         },
-        "fanclub_design_customlink_details": [],
+        "fanclub_design_customlink_details": [
+          {
+            "id": 2546,
+            "display_order": 1,
+            "title": "公式サイト",
+            "url": "https://mofucafe.xii.jp/"
+          }
+        ],
         "logo_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_designs/22063/logo_image_path?time=1781157671",
         "fanclub_design_sub_page_title": {
           "vod_title": "",
@@ -125974,7 +125108,7 @@
               "icon_image_path": "",
               "id": 2
             },
-            "id": 36739,
+            "id": 36875,
             "sns_page_url": "https://www.youtube.com/c/MohumohuPetCafe"
           },
           {
@@ -125983,7 +125117,7 @@
               "icon_image_path": "",
               "id": 1
             },
-            "id": 36740,
+            "id": 36876,
             "sns_page_url": "https://x.com/mohumohucafe_"
           },
           {
@@ -125992,7 +125126,7 @@
               "icon_image_path": "",
               "id": 3
             },
-            "id": 36741,
+            "id": 36877,
             "sns_page_url": "https://www.instagram.com/mohumohucafechan/"
           },
           {
@@ -126001,7 +125135,7 @@
               "icon_image_path": "",
               "id": 6
             },
-            "id": 36742,
+            "id": 36878,
             "sns_page_url": "https://store.line.me/stickershop/author/1680375/ja"
           }
         ],
@@ -168892,7 +168026,7 @@
       "ga_measurement_id": null,
       "site_hashtags": [
         {
-          "id": 1839,
+          "id": 1864,
           "hashtag_name": "ASMR"
         }
       ],
@@ -174885,7 +174019,7 @@
       "site_hashtags": [],
       "current_fanclub_design": {
         "app_show_shop": false,
-        "app_cover_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1366/fanclub_design_images/256461/fanclub_app_settings.cover_image_path?time=1791875322",
+        "app_cover_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1366/fanclub_design_images/258075/fanclub_app_settings.cover_image_path?time=1798169239",
         "full_screen_logo_image_url": null,
         "fanclub_menus": [
           {
@@ -175120,13 +174254,13 @@
         },
         "fanclub_design_customlink_details": [
           {
-            "id": 2409,
+            "id": 2549,
             "display_order": 1,
             "title": "Profile",
             "url": "https://tencarat.co.jp/nakayamasatsuki/"
           },
           {
-            "id": 2410,
+            "id": 2550,
             "display_order": 2,
             "title": "Contact",
             "url": "https://tencarat.co.jp/contact-us/"
@@ -175194,7 +174328,7 @@
         }
       },
       "favicon_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1366/fanclub_design_images/256452/fanclub_designs.favicon_image_path?time=1791875016",
-      "description": "中山咲月のオフィシャルファンクラブ「中山帝国」では、ここだけの限定コンテンツをお楽しみいただけます。"
+      "description": "中山咲月のオフィシャルファンクラブ「中山帝国」では、ここだけの限定コンテンツをお楽しみいただけます。\n\nPH：高野友也　ST：Die-co★　HM：齊藤沙織"
     },
     "generate": true
   },
@@ -180511,7 +179645,290 @@
         }
       },
       "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1408/fanclub_design_images/257507/fanclub_designs.favicon_image_path?time=1796109389",
-      "description": "『元カゲキ派のモトカ』によるニコニコチャンネルプラス『モトカの革命ゼミ』。\n巨大独占資本であるGoogle社の軛から放たれ、本音の「総括」が全て明かされる。\nさらなる徹底した深掘り解説や生配信、そもそもYouTubeでは取り上げられないテーマまで含めて闘争する。\nなお、このチャンネルにも政治的意図や、過激な主張は一切ありません。"
+      "description": "『元カゲキ派のモトカ』によるニコニコチャンネルプラス『モトカの革命ゼミ』。\nアルゴリズムと定刻主義から放たれ、本音の「総括」が全て明かされる。\nYouTube本編では収まりきらない、より教育的で、より教養的な深掘り解説や生配信、制作資料・ボツ案の公開まで含めて徹底的に闘争する。\nなお、このチャンネルにも政治的意図や、過激な主張は一切ありません。"
+    },
+    "generate": true
+  },
+  {
+    "id": 1409,
+    "name": "渡瀬結月と佐々木李子の「ゆづりこといっしょ」",
+    "url": "https://nicochannel.jp/yuzurico2525",
+    "raw": {
+      "ga_measurement_id": null,
+      "site_hashtags": [
+        {
+          "id": 1884,
+          "hashtag_name": "声優"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": null,
+        "app_cover_image_url": null,
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 105218,
+            "menu_item_header": "入会はこちら",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": "https://nicochannel.jp/yuzurico2525/welcome",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105219,
+            "menu_item_header": "おたよりフォーム",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": "https://forms.gle/euKfSh7kit7LPVzC8",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105220,
+            "menu_item_header": "LIVE",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 4,
+              "menu_item_name": "生放送"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105221,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105222,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 5,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105223,
+            "menu_item_header": "【Xアカウント】渡瀬結月",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 6,
+            "menu_item_link_url": "https://x.com/Watase_Yuzuki",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          },
+          {
+            "id": 105224,
+            "menu_item_header": "【Xアカウント】佐々木李子",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 7,
+            "menu_item_link_url": "https://x.com/sasakirico",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          },
+          {
+            "id": 105225,
+            "menu_item_header": "【Instagramアカウント】渡瀬結月",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 8,
+            "menu_item_link_url": "https://www.instagram.com/watase_yuzuki/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          },
+          {
+            "id": 105226,
+            "menu_item_header": "【Instagramアカウント】佐々木李子",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 9,
+            "menu_item_link_url": "https://www.instagram.com/sasakirico_official/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 1,
+          "design_color_theme_details": [
+            {
+              "color_code": "#5D54C0",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 1
+            },
+            {
+              "color_code": "#B752F2",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 2
+            },
+            {
+              "color_code": "#008FAD",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 3
+            },
+            {
+              "color_code": "#51EEC8",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 4
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 1,
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1409/fanclub_design_images/257881/fanclub_designs.site_icon_image_path?time=1797487942",
+        "full_screen_menu_color_code": "#5D54C0",
+        "design_background": {
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1409/fanclub_design_images/257876/fanclub_designs.logo_image_path?time=1797487354",
+        "fanclub_design_sub_page_title": null,
+        "fanclub_footer_snses": [
+          {
+            "fanclub_sns": {
+              "display_name": "X(旧Twitter)",
+              "icon_image_path": "",
+              "id": 1
+            },
+            "id": 36924,
+            "sns_page_url": "https://x.com/yuzurico_ch"
+          }
+        ],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "渡瀬結月と佐々木李子の「ゆづりこといっしょ」",
+      "thumbnail_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1409/fanclub_design_images/257880/fanclub_designs.thumbnail_image_path?time=1797487529",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01409",
+      "hash_tag": "#ゆづりこ",
+      "content_provider": {
+        "copyright": "提供：株式会社ボルデ",
+        "service_provider": null,
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "ニコニコチャンネルプラス"
+        }
+      },
+      "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/1409/fanclub_design_images/257879/fanclub_designs.favicon_image_path?time=1797487520",
+      "description": "声優・渡瀬結月と佐々木李子のニコニコチャンネルプラスです！\n\nあそんで、まなんで、つくって、そだてて。\n2人でいっしょに、いろいろなことにチャレンジ！\n\nゆづとりこと、あなたもいっしょに！\n『ゆづりこといっしょ』"
     },
     "generate": true
   },
@@ -182455,6 +181872,249 @@
       },
       "favicon_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1426/fanclub_design_images/257850/fanclub_designs.favicon_image_path?time=1797472784",
       "description": null
+    },
+    "generate": true
+  },
+  {
+    "id": 1427,
+    "name": "伊東健人のよばなし",
+    "url": "https://audee-membership.jp/ito-kent",
+    "raw": {
+      "ga_measurement_id": "G-BWBX1XJDW5",
+      "site_hashtags": [
+        {
+          "id": 1868,
+          "hashtag_name": "アニメ・声優"
+        }
+      ],
+      "current_fanclub_design": {
+        "app_show_shop": false,
+        "app_cover_image_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_sites/1427/fanclub_design_images/258035/fanclub_app_settings.cover_image_path?time=1798103410",
+        "full_screen_logo_image_url": null,
+        "fanclub_menus": [
+          {
+            "id": 105005,
+            "menu_item_header": "RADIO",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": "https://audee-membership.jp/ito-kent/videos?tags%5B%5D=RADIO",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105006,
+            "menu_item_header": "MESSAGE",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 2,
+            "menu_item_link_url": "https://www.tfm.co.jp/f/ito-kent/message",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105007,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105008,
+            "menu_item_header": "番組紹介",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 4,
+            "menu_item_link_url": "https://audee-membership.jp/ito-kent/articles/news/ar2UFhbZWc2djn66gcvi5gvz",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105009,
+            "menu_item_header": "会員特典",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 5,
+            "menu_item_link_url": "https://audee-membership.jp/ito-kent/articles/news/arUKNPjxhA8PkBhTqsn3XKwh",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105010,
+            "menu_item_header": "番組公式「X」",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 6,
+            "menu_item_link_url": "https://x.com/ito_yobanashi",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          },
+          {
+            "id": 105011,
+            "menu_item_header": "伊東健人公式「X」",
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 7,
+            "menu_item_link_url": "https://x.com/21s_ken",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          }
+        ],
+        "design_color_theme": {
+          "id": 9271,
+          "design_color_theme_details": [
+            {
+              "color_code": "#225db7",
+              "design_color_type": {
+                "type_name": "プライマリーカラー",
+                "id": 1
+              },
+              "id": 37117
+            },
+            {
+              "color_code": "#225db7",
+              "design_color_type": {
+                "type_name": "アクセントカラー",
+                "id": 2
+              },
+              "id": 37118
+            },
+            {
+              "color_code": "#ec6e07",
+              "design_color_type": {
+                "type_name": "グラデーション開始色",
+                "id": 3
+              },
+              "id": 37119
+            },
+            {
+              "color_code": "#ffb500",
+              "design_color_type": {
+                "type_name": "グラデーション終了色",
+                "id": 4
+              },
+              "id": 37120
+            }
+          ]
+        },
+        "design_global_menu_font": {
+          "font_name": "デフォルト",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "design_elevation": {
+          "material_ui_code": "shadow",
+          "id": 1,
+          "object_elevation_style_name": "シャドウ"
+        },
+        "design_header_font": {
+          "id": 7,
+          "font_name": "Train One",
+          "is_japanese_supported": true,
+          "css_url": null
+        },
+        "app_icon_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_sites/1427/fanclub_design_images/257730/fanclub_designs.site_icon_image_path?time=1797221991",
+        "full_screen_menu_color_code": null,
+        "design_background": {
+          "id": 2,
+          "color_code": "#000000",
+          "background_color_name": "ブラック"
+        },
+        "design_drawer_menu": {
+          "id": 1,
+          "menu_name": "テーマ1（デフォルト）"
+        },
+        "fanclub_design_customlink_details": [],
+        "logo_image_url": null,
+        "fanclub_design_sub_page_title": {
+          "vod_title": "コンテンツ",
+          "live_title": "生配信",
+          "application_form_title": null
+        },
+        "fanclub_footer_snses": [],
+        "design_shape": {
+          "id": 1,
+          "shape_name": "ラウンド"
+        }
+      },
+      "fanclub_site_name": "伊東健人のよばなし",
+      "thumbnail_image_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_sites/1427/fanclub_design_images/258032/fanclub_designs.thumbnail_image_path?time=1798103356",
+      "gtm_container_id": null,
+      "facebook_app_id": null,
+      "fanclub_code": "FCS01427",
+      "hash_tag": "#いとうよばなし",
+      "content_provider": {
+        "copyright": "Copyright © TOKYO FM Broadcasting Co., Ltd. All rights reserved.",
+        "service_provider": "© DWANGO Co., Ltd.",
+        "shop_url": null,
+        "fanclub_release_status": {
+          "fanclub_release_status_type": {
+            "id": 3
+          }
+        }
+      },
+      "fanclub_group": {
+        "primary_content_provider": {
+          "fanclub_site_name": "Podcasts Membership"
+        }
+      },
+      "favicon_url": null,
+      "description": "声優/アーティスト 伊東健人 初のTOKYO FMレギュラー番組！\n\n夜ふかし、世話（よばなし）、四方山話\n時には、よい歌、よい曲、よい音を\n伊東健人があなたに様々な「よ」ばなしをしていきます\n最後までどうぞよしなに…"
     },
     "generate": true
   },

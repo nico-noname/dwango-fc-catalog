@@ -27399,7 +27399,7 @@
         "full_screen_logo_image_url": null,
         "fanclub_menus": [
           {
-            "id": 19003,
+            "id": 104954,
             "menu_item_header": "LIVE",
             "use_blank_target": false,
             "article_theme": null,
@@ -27416,7 +27416,7 @@
             }
           },
           {
-            "id": 19004,
+            "id": 104955,
             "menu_item_header": "VIDEO",
             "use_blank_target": false,
             "article_theme": null,
@@ -27433,7 +27433,7 @@
             }
           },
           {
-            "id": 19005,
+            "id": 104956,
             "menu_item_header": null,
             "use_blank_target": false,
             "article_theme": {
@@ -27506,7 +27506,7 @@
           "is_japanese_supported": true,
           "css_url": null
         },
-        "app_icon_url": null,
+        "app_icon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/240/fanclub_design_images/257682/fanclub_designs.site_icon_image_path?time=1796884650",
         "full_screen_menu_color_code": null,
         "design_background": {
           "id": 1,
@@ -27527,7 +27527,7 @@
               "icon_image_path": "",
               "id": 2
             },
-            "id": 6465,
+            "id": 36860,
             "sns_page_url": "https://www.youtube.com/channel/UCsUcGsLxEOzEA0D_gjKd47Q"
           },
           {
@@ -27536,7 +27536,7 @@
               "icon_image_path": "",
               "id": 1
             },
-            "id": 6466,
+            "id": 36861,
             "sns_page_url": "https://twitter.com/sumiwataru88?t=w3eic5xdIKxLYIwLvp9rRg&s=09"
           },
           {
@@ -27545,7 +27545,7 @@
               "icon_image_path": "",
               "id": 3
             },
-            "id": 6467,
+            "id": 36862,
             "sns_page_url": "https://www.instagram.com/sumiwataru88"
           },
           {
@@ -27554,8 +27554,17 @@
               "icon_image_path": "",
               "id": 6
             },
-            "id": 6468,
+            "id": 36863,
             "sns_page_url": "https://lin.ee/nNdOVkq"
+          },
+          {
+            "fanclub_sns": {
+              "display_name": "tiktok",
+              "icon_image_path": "",
+              "id": 5
+            },
+            "id": 36864,
+            "sns_page_url": "https://www.tiktok.com/@sumiwataru88?_r=1&_t=ZS-9C6WtPtxoPc"
           }
         ],
         "design_shape": {
@@ -27564,7 +27573,7 @@
         }
       },
       "fanclub_site_name": "スミワタル「元気の出るピアノ＋」",
-      "thumbnail_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/240/thumbnail_image_path?time=1671051303",
+      "thumbnail_image_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/240/fanclub_design_images/257681/fanclub_designs.thumbnail_image_path?time=1796884505",
       "gtm_container_id": null,
       "facebook_app_id": null,
       "fanclub_code": "FCS00240",
@@ -27584,8 +27593,8 @@
           "fanclub_site_name": "ニコニコチャンネルプラス"
         }
       },
-      "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/240/favicon_path?time=1671051303",
-      "description": "大阪在住のピアニスト。全国優勝者（３つの大会でそれぞれ日本一）\n【元気の出るピアノ】ピアノ演奏と動画を通じて励まし、ときに寄り添い、“笑顔と元気”を届けたい！！〈YouTube登録者数９万人〉\n\n生配信ではピアノ演奏や雑談を行います！！"
+      "favicon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/240/fanclub_design_images/257683/fanclub_designs.favicon_image_path?time=1796884659",
+      "description": "大阪在住のピアニスト。全国優勝者（３つの大会でそれぞれ日本一）\n【元気の出るピアノ】ピアノ演奏と動画を通じて励まし、ときに寄り添い、“笑顔と元気”を届けたい！！〈YouTube登録者数16万人・総再生回数１億回〉\n\n生配信ではピアノ演奏や雑談を行います！\n\nここでしか見れない限定動画多数！！"
     },
     "generate": true
   },

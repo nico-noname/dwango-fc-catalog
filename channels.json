@@ -42722,7 +42722,7 @@
         "shop_url": null,
         "fanclub_release_status": {
           "fanclub_release_status_type": {
-            "id": 3
+            "id": 4
           }
         }
       },
@@ -79047,7 +79047,7 @@
       ],
       "current_fanclub_design": {
         "app_show_shop": false,
-        "app_cover_image_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_designs/19376/app_cover_image_path?time=1773673583",
+        "app_cover_image_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_sites/731/fanclub_design_images/258083/fanclub_app_settings.cover_image_path?time=1798170669",
         "full_screen_logo_image_url": null,
         "fanclub_menus": [
           {
@@ -79226,7 +79226,7 @@
           "is_japanese_supported": true,
           "css_url": null
         },
-        "app_icon_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_designs/19376/app_icon_path?time=1773673583",
+        "app_icon_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_sites/731/fanclub_design_images/258084/fanclub_designs.site_icon_image_path?time=1798170784",
         "full_screen_menu_color_code": null,
         "design_background": {
           "id": 2,
@@ -79297,7 +79297,7 @@
         }
       },
       "fanclub_site_name": "No BUDDiiS",
-      "thumbnail_image_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_sites/731/thumbnail_image_path?time=1771522288",
+      "thumbnail_image_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_sites/731/fanclub_design_images/258077/fanclub_designs.thumbnail_image_path?time=1798169946",
       "gtm_container_id": null,
       "facebook_app_id": null,
       "fanclub_code": "FCS00731",
@@ -164271,7 +164271,7 @@
         "full_screen_logo_image_url": null,
         "fanclub_menus": [
           {
-            "id": 104104,
+            "id": 105101,
             "menu_item_header": "NEWS",
             "use_blank_target": false,
             "article_theme": null,
@@ -164288,7 +164288,7 @@
             }
           },
           {
-            "id": 104105,
+            "id": 105102,
             "menu_item_header": "MOVIE",
             "use_blank_target": false,
             "article_theme": null,
@@ -164305,7 +164305,7 @@
             }
           },
           {
-            "id": 104106,
+            "id": 105103,
             "menu_item_header": "MAGAZINE",
             "use_blank_target": false,
             "article_theme": null,
@@ -164322,12 +164322,29 @@
             }
           },
           {
-            "id": 104107,
-            "menu_item_header": "雑誌『メンズユニット』",
+            "id": 105104,
+            "menu_item_header": "お問い合わせ",
             "use_blank_target": true,
             "article_theme": null,
             "video_tag": null,
             "display_order": 4,
+            "menu_item_link_url": "https://cute-books.com/contact/",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 2,
+              "name": "フッター"
+            }
+          },
+          {
+            "id": 105105,
+            "menu_item_header": "雑誌『メンズユニット』",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 5,
             "menu_item_link_url": "https://www.fujisan.co.jp/product/1281706843/",
             "fanclub_menu_item_type": {
               "id": 1,
@@ -164413,7 +164430,7 @@
               "icon_image_path": "",
               "id": 3
             },
-            "id": 36558,
+            "id": 36895,
             "sns_page_url": "https://www.instagram.com/mensunit_official/"
           },
           {
@@ -164422,7 +164439,7 @@
               "icon_image_path": "",
               "id": 1
             },
-            "id": 36559,
+            "id": 36896,
             "sns_page_url": "https://x.com/MENSUNIT"
           }
         ],

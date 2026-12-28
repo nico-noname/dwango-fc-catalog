@@ -49832,7 +49832,7 @@
         "full_screen_logo_image_url": null,
         "fanclub_menus": [
           {
-            "id": 103581,
+            "id": 105109,
             "menu_item_header": "RADIO",
             "use_blank_target": false,
             "article_theme": null,
@@ -49849,7 +49849,7 @@
             }
           },
           {
-            "id": 103582,
+            "id": 105110,
             "menu_item_header": "MESSAGE",
             "use_blank_target": true,
             "article_theme": null,
@@ -49866,12 +49866,32 @@
             }
           },
           {
-            "id": 103583,
+            "id": 105111,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
+            "video_tag": null,
+            "display_order": 3,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 3,
+              "menu_item_name": "記事"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105112,
             "menu_item_header": null,
             "use_blank_target": false,
             "article_theme": null,
             "video_tag": "動画",
-            "display_order": 3,
+            "display_order": 4,
             "menu_item_link_url": null,
             "fanclub_menu_item_type": {
               "id": 2,
@@ -49883,12 +49903,12 @@
             }
           },
           {
-            "id": 103584,
+            "id": 105113,
             "menu_item_header": "番組紹介",
             "use_blank_target": true,
             "article_theme": null,
             "video_tag": null,
-            "display_order": 4,
+            "display_order": 5,
             "menu_item_link_url": "https://audee-membership.jp/mahoyaku-stage/articles/news/arrzKrfEkWQ3Dkwf6RYcoXmd",
             "fanclub_menu_item_type": {
               "id": 1,
@@ -49900,12 +49920,12 @@
             }
           },
           {
-            "id": 103585,
+            "id": 105114,
             "menu_item_header": "会員特典",
             "use_blank_target": true,
             "article_theme": null,
             "video_tag": null,
-            "display_order": 5,
+            "display_order": 6,
             "menu_item_link_url": "https://audee-membership.jp/mahoyaku-stage/articles/news/arBD7oRMv4Z74QeomZoftUo9",
             "fanclub_menu_item_type": {
               "id": 1,
@@ -111927,7 +111947,7 @@
         "shop_url": null,
         "fanclub_release_status": {
           "fanclub_release_status_type": {
-            "id": 3
+            "id": 4
           }
         }
       },
@@ -164665,7 +164685,7 @@
         "shop_url": null,
         "fanclub_release_status": {
           "fanclub_release_status_type": {
-            "id": 3
+            "id": 4
           }
         }
       },

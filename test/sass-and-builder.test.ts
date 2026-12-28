@@ -1,7 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { compileSass } from "../src/build/sass-compiler.ts";
+import { compileSass, tagColorsFor } from "../src/build/sass-compiler.ts";
+import { CUSTOM_PLATFORM, PLATFORMS } from "../src/data/platforms.ts";
 import { buildHtml } from "../src/build/builder.ts";
 import { CONFIG } from "../src/config.ts";
 import type { Channel } from "../src/types.ts";
@@ -11,9 +12,12 @@ test("sass: compiles and includes platform tag colours from data", async () => {
   assert.ok(css.includes(".tag-platform.nicoplus"));
   assert.ok(css.includes("#b22222"));
   assert.ok(css.includes(".tag-platform.sheeta"));
-  assert.ok(css.includes("#4682b4"));
-  // Bayfm's tag is gold (#ffd700), not its navy brand colour.
-  assert.match(css, /\.tag-platform\.bayfm\s*\{\s*background:\s*#ffd700;?\s*\}/);
+  // Sheeta's background is darkened just enough for white AA text;
+  // the brand colour #4682b4 itself is not emitted.
+  assert.match(css, /\.tag-platform\.sheeta\s*\{\s*background:\s*#427bab;\s*color:\s*#ffffff;?\s*\}/);
+  // Bayfm's tag is gold (#ffd700), not its navy brand colour, with
+  // black text (white on gold is only 1.40:1).
+  assert.match(css, /\.tag-platform\.bayfm\s*\{\s*background:\s*#ffd700;\s*color:\s*#000000;?\s*\}/);
   assert.ok(css.includes("content-visibility: auto"));
   assert.ok(css.includes("color-scheme: light dark"));
   assert.ok(css.includes(".visually-hidden"));
@@ -22,6 +26,33 @@ test("sass: compiles and includes platform tag colours from data", async () => {
   assert.ok(css.includes(".hidden-card"));
   assert.ok(css.includes("flex-wrap: wrap"));
   assert.ok(css.includes("@media (max-width: 640px)"));
+});
+
+test("tag colours: white/black derived from tagColor, Sheeta darkened, Sapocia exception", () => {
+  const bySlug = new Map(
+    [...PLATFORMS, CUSTOM_PLATFORM].map((p) => [p.slug, tagColorsFor(p.slug, p.tagColor)]),
+  );
+  // White text on the brand colour already meets AA.
+  for (const slug of ["nicoplus", "qlover", "audee", "stardust"]) {
+    assert.equal(bySlug.get(slug)?.color, "#ffffff", slug);
+  }
+  // Sheeta: background darkened ~5% so white reaches AA.
+  assert.deepEqual(bySlug.get("sheeta"), { background: "#427bab", color: "#ffffff" });
+  // Sapocia: the one documented exception, white on brand pink.
+  assert.deepEqual(bySlug.get("sapocia"), { background: "#f15ba6", color: "#ffffff" });
+  // Too light to fix by slight darkening: black text, brand bg kept.
+  for (const slug of ["bayfm", "custom", "tunku"]) {
+    assert.equal(bySlug.get(slug)?.color, "#000000", slug);
+  }
+  assert.equal(bySlug.get("tunku")?.background, "#14a4ad");
+  // The rule itself, on colours no platform uses yet: a near-miss
+  // mid-tone darkens, a light colour flips to black.
+  assert.equal(tagColorsFor("newplat", "#4682b4").color, "#ffffff");
+  assert.notEqual(tagColorsFor("newplat", "#4682b4").background, "#4682b4");
+  assert.deepEqual(tagColorsFor("newplat", "#ffd700"), {
+    background: "#ffd700",
+    color: "#000000",
+  });
 });
 
 const mockChannels: Channel[] = [

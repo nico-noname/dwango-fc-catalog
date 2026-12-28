@@ -2,6 +2,7 @@
 // replaces the __PLATFORM_COLORS__ marker below with a
 // $platform-tag-colors map generated from src/data/platforms.ts.
 
+@use "sass:list";
 @use "sass:map";
 
 /* __PLATFORM_COLORS__ */
@@ -298,10 +299,12 @@ a {
       border-radius: 4px;
 
       &-platform {
-        color: #fff;
-        @each $slug, $color in $platform-tag-colors {
+        // (background, text) pairs derived in sass-compiler.ts so
+        // every tag meets WCAG AA (Sapocia excepted, see there).
+        @each $slug, $pair in $platform-tag-colors {
           &.#{$slug} {
-            background: $color;
+            background: list.nth($pair, 1);
+            color: list.nth($pair, 2);
           }
         }
       }

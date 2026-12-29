@@ -152487,7 +152487,7 @@
       "ga_measurement_id": null,
       "site_hashtags": [
         {
-          "id": 1551,
+          "id": 1887,
           "hashtag_name": "女性向け"
         }
       ],
@@ -160424,7 +160424,7 @@
         "full_screen_logo_image_url": "https://cdn.sheeta.jp/public_html/site_design/fanclub_sites/1286/fanclub_design_images/254304/fanclub_top_main_visuals.full_screen_logo_image_path?time=1786416391",
         "fanclub_menus": [
           {
-            "id": 104903,
+            "id": 105243,
             "menu_item_header": null,
             "use_blank_target": false,
             "article_theme": {
@@ -160444,7 +160444,7 @@
             }
           },
           {
-            "id": 104904,
+            "id": 105244,
             "menu_item_header": "SCHEDULE",
             "use_blank_target": true,
             "article_theme": null,
@@ -160461,7 +160461,7 @@
             }
           },
           {
-            "id": 104905,
+            "id": 105245,
             "menu_item_header": "PHOTO&MOVIE",
             "use_blank_target": true,
             "article_theme": null,
@@ -160478,12 +160478,29 @@
             }
           },
           {
-            "id": 104906,
-            "menu_item_header": "TICKET",
+            "id": 105246,
+            "menu_item_header": "STAFF BLOG",
             "use_blank_target": true,
             "article_theme": null,
             "video_tag": null,
             "display_order": 4,
+            "menu_item_link_url": "https://sheeta.jp/momoka-ueda_fc/articles/blog",
+            "fanclub_menu_item_type": {
+              "id": 1,
+              "menu_item_name": "カスタム"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105247,
+            "menu_item_header": "TICKET",
+            "use_blank_target": true,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 5,
             "menu_item_link_url": "https://sheeta.jp/momoka-ueda_fc/articles/ticket",
             "fanclub_menu_item_type": {
               "id": 1,
@@ -160495,12 +160512,12 @@
             }
           },
           {
-            "id": 104907,
+            "id": 105248,
             "menu_item_header": null,
             "use_blank_target": false,
             "article_theme": null,
             "video_tag": null,
-            "display_order": 5,
+            "display_order": 6,
             "menu_item_link_url": null,
             "fanclub_menu_item_type": {
               "id": 4,
@@ -160512,12 +160529,12 @@
             }
           },
           {
-            "id": 104908,
+            "id": 105249,
             "menu_item_header": "SHOP",
             "use_blank_target": true,
             "article_theme": null,
             "video_tag": null,
-            "display_order": 6,
+            "display_order": 7,
             "menu_item_link_url": "https://sheeta.jp/momoka-ueda_fc/articles/shop",
             "fanclub_menu_item_type": {
               "id": 1,
@@ -160607,7 +160624,7 @@
               "icon_image_path": "",
               "id": 1
             },
-            "id": 36830,
+            "id": 36931,
             "sns_page_url": "https://x.com/mokakauta"
           },
           {
@@ -160616,7 +160633,7 @@
               "icon_image_path": "",
               "id": 2
             },
-            "id": 36831,
+            "id": 36932,
             "sns_page_url": "https://www.youtube.com/channel/UCrVpVdzOQTx6uOGIlMAMC4Q"
           },
           {
@@ -160625,7 +160642,7 @@
               "icon_image_path": "",
               "id": 3
             },
-            "id": 36832,
+            "id": 36933,
             "sns_page_url": "https://www.instagram.com/mokaka0625/"
           },
           {
@@ -160634,7 +160651,7 @@
               "icon_image_path": "",
               "id": 5
             },
-            "id": 36833,
+            "id": 36934,
             "sns_page_url": "https://www.tiktok.com/@mokaka0625"
           }
         ],

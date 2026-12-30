@@ -52194,7 +52194,7 @@
           }
         ],
         "design_color_theme": {
-          "id": 5785,
+          "id": 9276,
           "design_color_theme_details": [
             {
               "color_code": "#61a143",
@@ -52202,7 +52202,7 @@
                 "type_name": "プライマリーカラー",
                 "id": 1
               },
-              "id": 23157
+              "id": 37137
             },
             {
               "color_code": "#e56c9e",
@@ -52210,7 +52210,7 @@
                 "type_name": "アクセントカラー",
                 "id": 2
               },
-              "id": 23158
+              "id": 37138
             },
             {
               "color_code": "#76ca4e",
@@ -52218,7 +52218,7 @@
                 "type_name": "グラデーション開始色",
                 "id": 3
               },
-              "id": 23159
+              "id": 37139
             },
             {
               "color_code": "#25afdb",
@@ -52226,7 +52226,7 @@
                 "type_name": "グラデーション終了色",
                 "id": 4
               },
-              "id": 23160
+              "id": 37140
             }
           ]
         },
@@ -52249,9 +52249,9 @@
         "app_icon_url": "https://cdn.qlover.jp/public_html/site_design/fanclub_designs/16891/app_icon_path?time=1761024790",
         "full_screen_menu_color_code": "#61a143",
         "design_background": {
-          "id": 2,
-          "color_code": "#000000",
-          "background_color_name": "ブラック"
+          "id": 1,
+          "color_code": "#ffffff",
+          "background_color_name": "ホワイト"
         },
         "design_drawer_menu": {
           "id": 4,
@@ -93524,7 +93524,7 @@
         "shop_url": null,
         "fanclub_release_status": {
           "fanclub_release_status_type": {
-            "id": 3
+            "id": 4
           }
         }
       },
@@ -95764,7 +95764,7 @@
           "css_url": null
         },
         "app_icon_url": "https://cdn.nicochannel.jp/public_html/site_design/fanclub_sites/839/fanclub_design_images/253940/fanclub_designs.site_icon_image_path?time=1784703885",
-        "full_screen_menu_color_code": null,
+        "full_screen_menu_color_code": "#5D54C0",
         "design_background": {
           "id": 1,
           "color_code": "#ffffff",
@@ -122572,7 +122572,7 @@
         "shop_url": null,
         "fanclub_release_status": {
           "fanclub_release_status_type": {
-            "id": 3
+            "id": 4
           }
         }
       },
@@ -152691,7 +152691,7 @@
         "full_screen_logo_image_url": null,
         "fanclub_menus": [
           {
-            "id": 100432,
+            "id": 105115,
             "menu_item_header": null,
             "use_blank_target": false,
             "article_theme": null,
@@ -152708,7 +152708,7 @@
             }
           },
           {
-            "id": 100433,
+            "id": 105116,
             "menu_item_header": null,
             "use_blank_target": false,
             "article_theme": null,
@@ -152725,7 +152725,7 @@
             }
           },
           {
-            "id": 100434,
+            "id": 105117,
             "menu_item_header": null,
             "use_blank_target": false,
             "article_theme": {
@@ -152793,8 +152793,8 @@
           "object_elevation_style_name": "ボーダー"
         },
         "design_header_font": {
-          "id": 4,
-          "font_name": "Kiwi Maru",
+          "id": 8,
+          "font_name": "Potta One",
           "is_japanese_supported": true,
           "css_url": null
         },
@@ -152823,7 +152823,7 @@
               "icon_image_path": "",
               "id": 1
             },
-            "id": 35597,
+            "id": 36898,
             "sns_page_url": "https://x.com/miyako_pi?s=11&t=RKbPiRM3aKG14F1nm8Ggow"
           },
           {
@@ -152832,7 +152832,7 @@
               "icon_image_path": "",
               "id": 2
             },
-            "id": 35598,
+            "id": 36899,
             "sns_page_url": "https://youtube.com/@miyako999?si=WY8GiJrWeIO2ga1q"
           }
         ],
@@ -181953,7 +181953,7 @@
       "current_fanclub_design": {
         "app_show_shop": false,
         "app_cover_image_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_sites/1427/fanclub_design_images/258035/fanclub_app_settings.cover_image_path?time=1798103410",
-        "full_screen_logo_image_url": null,
+        "full_screen_logo_image_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_sites/1427/fanclub_design_images/258170/fanclub_top_main_visuals.full_screen_logo_image_path?time=1798546377",
         "fanclub_menus": [
           {
             "id": 105005,
@@ -182132,7 +182132,7 @@
           "css_url": null
         },
         "app_icon_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_sites/1427/fanclub_design_images/257730/fanclub_designs.site_icon_image_path?time=1797221991",
-        "full_screen_menu_color_code": null,
+        "full_screen_menu_color_code": "#225db7",
         "design_background": {
           "id": 2,
           "color_code": "#000000",
@@ -182156,7 +182156,7 @@
         }
       },
       "fanclub_site_name": "伊東健人のよばなし",
-      "thumbnail_image_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_sites/1427/fanclub_design_images/258032/fanclub_designs.thumbnail_image_path?time=1798103356",
+      "thumbnail_image_url": "https://cdn.audee-membership.jp/public_html/site_design/fanclub_sites/1427/fanclub_design_images/258171/fanclub_designs.thumbnail_image_path?time=1798546652",
       "gtm_container_id": null,
       "facebook_app_id": null,
       "fanclub_code": "FCS01427",

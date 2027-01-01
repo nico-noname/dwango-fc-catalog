@@ -159849,15 +159849,32 @@
         "full_screen_logo_image_url": null,
         "fanclub_menus": [
           {
-            "id": 101445,
+            "id": 105285,
+            "menu_item_header": null,
+            "use_blank_target": false,
+            "article_theme": null,
+            "video_tag": null,
+            "display_order": 1,
+            "menu_item_link_url": null,
+            "fanclub_menu_item_type": {
+              "id": 2,
+              "menu_item_name": "動画"
+            },
+            "fanclub_menu_type": {
+              "id": 1,
+              "name": "ヘッダー"
+            }
+          },
+          {
+            "id": 105286,
             "menu_item_header": null,
             "use_blank_target": false,
             "article_theme": {
-              "theme_relative_url": "news",
-              "theme_name": "NEWS"
+              "theme_relative_url": "blog",
+              "theme_name": "BLOG"
             },
             "video_tag": null,
-            "display_order": 1,
+            "display_order": 2,
             "menu_item_link_url": null,
             "fanclub_menu_item_type": {
               "id": 3,
@@ -159869,16 +159886,19 @@
             }
           },
           {
-            "id": 101446,
+            "id": 105287,
             "menu_item_header": null,
             "use_blank_target": false,
-            "article_theme": null,
+            "article_theme": {
+              "theme_relative_url": "news",
+              "theme_name": "NEWS"
+            },
             "video_tag": null,
-            "display_order": 2,
+            "display_order": 3,
             "menu_item_link_url": null,
             "fanclub_menu_item_type": {
-              "id": 2,
-              "menu_item_name": "動画"
+              "id": 3,
+              "menu_item_name": "記事"
             },
             "fanclub_menu_type": {
               "id": 1,
